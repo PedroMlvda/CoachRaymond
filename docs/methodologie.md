@@ -79,3 +79,7 @@ Les prédictions sont expérimentales. Une cible observable, définie avant l'ef
 15. Seiler & Kjerland, 2006, quantification de la distribution des intensités. [PMID 16430681](https://pubmed.ncbi.nlm.nih.gov/16430681/).
 
 Bibliographie de départ, non revue systématique exhaustive. Les sources et limites s'appuient également sur les travaux d'audit et le retour d'expérience antérieurs, dont seuls les principes génériques sont repris ici.
+
+## Parcours pédagogique et boucle de réévaluation
+
+Le [guide de démarrage](guide-demarrage.md) explicite l'assessment initial, les phases et le suivi. L'audit établit les références pertinentes et leurs limites ; un test FTP peut être proposé lorsque nécessaire et approprié, jamais imposé. Après chaque séance, puis chaque semaine, le coach examine le réalisé et la tolérance. À la fin de chaque phase, le [bilan approfondi](../prompts/09-bilan-phase.md) confronte objectifs, critères et observations comparables ; il propose maintien, prolongation, transition ou adaptation. Toutes les décisions approuvées sont conservées à l'extérieur du chat. Les routines et rappels sont configurables, pas des obligations.

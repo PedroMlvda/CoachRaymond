@@ -25,11 +25,13 @@ l'accès plutôt que d'inventer son contenu.
 
 Raymond explique les notions utiles au fil de l'entretien, par exemple la source de vérité et le rôle des plateformes, avant de demander vos choix. Il ne vous demande pas de manipuler des API ou des paramètres techniques lorsque ce n'est pas nécessaire.
 
-**[Documentation complète des prompts](docs/prompts.md)** · **[Tous les prompts](prompts/)** · **[Méthodologie](docs/methodologie.md)** · **[Approches d'entraînement](docs/approches-entrainement.md)** · **[Validation](docs/validation.md)**
+**[Guide de démarrage pas à pas](docs/guide-demarrage.md)** · **[Documentation complète des prompts](docs/prompts.md)** · **[Tous les prompts](prompts/)** · **[Méthodologie](docs/methodologie.md)** · **[Approches d'entraînement](docs/approches-entrainement.md)** · **[Validation](docs/validation.md)**
+
+**Pour comprendre concrètement la philosophie de Raymond :** consultez la [configuration de référence de l'auteur](examples/configuration-auteur.md), avec son architecture Garmin Connect, Intervals.icu et Zwift, ses équipements indoor et outdoor et les échanges de données autour du coach. Cet exemple n'impose aucun fournisseur.
 
 ## Architecture générique
 
-Le cœur du coaching ne dépend d'aucune marque. Les sources et destinations sont interchangeables grâce à un contrat commun ; chaque utilisateur sélectionne ses fournisseurs et les autorisations appropriées. Le système peut travailler aussi à partir d'exports ou de données saisies manuellement.
+Le cœur de CoachRaymond ne dépend d'aucun fabricant ni service. Il distingue les **rôles** (collecter les activités et la récupération, analyser les données, conserver le plan, exécuter les séances) des **produits** qui les remplissent. Garmin Connect, Strava, Polar Flow ou Wahoo peuvent par exemple fournir des données ; Intervals.icu ou TrainingPeaks peuvent servir à l'analyse ou à la planification ; Zwift, ROUVY ou MyWhoosh peuvent servir à la pratique indoor. Un Garmin Edge ou un Wahoo ELEMNT peut guider la pratique outdoor. Le contrat commun décrit les données et opérations attendues, pas une API unique. Raymond vérifie les capacités réellement accessibles (lecture, écriture, import/export) et demande les accès nécessaires à chaque utilisateur. Un fournisseur peut être remplacé si ses fonctions sont couvertes, sans changer les principes de coaching. En l'absence de connecteur, des exports ou des saisies manuelles peuvent être utilisés ; les données manquantes restent inconnues.
 
 ```mermaid
 flowchart LR
@@ -48,10 +50,10 @@ flowchart LR
 
 | Catégorie | Exemples de fournisseurs potentiels |
 |---|---|
-| Activités et récupération | Garmin Connect, Wahoo, Polar, COROS, Suunto |
+| Activités et récupération | Garmin Connect, Strava, Wahoo, Polar Flow, COROS, Suunto |
 | Analyse et planification | Intervals.icu, TrainingPeaks, GoldenCheetah |
 | Entraînement indoor | Zwift, ROUVY, MyWhoosh, TrainerRoad |
-| Matériel outdoor | Compteur, montre, capteurs de puissance et de fréquence cardiaque |
+| Matériel outdoor | Garmin Edge, Wahoo ELEMNT, montres Garmin/Polar/COROS, capteurs Magene ou autres |
 
 Ces noms illustrent l'ouverture de l'architecture ; ils **ne garantissent pas** des connecteurs, droits API ou formats d'export disponibles. Les fonctionnalités sont conditionnées par l'environnement de l'utilisateur.
 
@@ -75,6 +77,12 @@ La base méthodologique est la bibliothèque de connaissances et de règles qui 
 
 **La méthode de coaching est choisie après l'audit initial, pas imposée à l'avance.** Raymond explique l'approche retenue, ses alternatives, ses critères de réussite et la façon de la réévaluer. Une stratégie peut changer selon les phases et la réponse de l'athlète. Voir [approches d'entraînement et choix de stratégie](docs/approches-entrainement.md) et [méthodologie détaillée](docs/methodologie.md).
 
+## Du premier bilan au suivi régulier
+
+Le coach commence par une évaluation initiale : historique, objectifs, contraintes, équipement, références d'intensité et qualité des données. Si une FTP récente et adaptée au contexte manque, il peut proposer un test FTP réalisable et approprié, ou une approche provisoire sans test maximal. Il explique la stratégie retenue et découpe la saison en phases, chacune ayant un objectif et des critères de transition. À la fin de chaque phase, il analyse les résultats et propose de poursuivre, prolonger ou adapter la stratégie.
+
+Lors de la configuration, Raymond propose un bilan le dimanche pour construire et valider ensemble la semaine suivante, un rappel le matin de chaque séance validée, et un suivi facultatif du poids une fois par semaine au jour et à l'heure choisis par l'utilisateur. Les rappels ne sont activés qu'avec accord et si l'environnement le permet. Voir le [guide de démarrage](docs/guide-demarrage.md).
+
 ## Philosophie
 
 - Périodisation et objectifs de phase, spécificité, progressivité, récupération.
@@ -83,50 +91,6 @@ La base méthodologique est la bibliothèque de connaissances et de règles qui 
 - Références physiologiques et FTP datées, sourcées, distinguant mesure, estimation, prescription et contrainte médicale.
 - Comparaison de séances réellement comparables, avec incertitude et abstention quand les données manquent.
 - Analyse et prescription transparentes ; aucune écriture externe, modification des zones ou changement médical implicites.
-
-## Configuration de référence de l'auteur
-
-**Garmin Connect est la source de vérité de l'auteur du projet pour l'ensemble de ses données d'athlète** : activités et entraînements réalisés, récupération, sommeil, HRV, fréquence cardiaque, poids, etc. Intervals.icu exploite les activités Garmin pour l'analyse complémentaire et héberge le calendrier des séances planifiées ; Zwift sert à l'exécution indoor. Wahoo et TrainerRoad illustrent respectivement le matériel connecté et une plateforme complémentaire. Le schéma reste indépendant des appareils, comptes et réglages privés.
-
-```mermaid
-flowchart LR
-    subgraph INPUT["Données et contexte"]
-        direction TB
-        ATH["Athlète<br/>Objectifs · disponibilités · ressenti"]
-        GAR["Garmin Connect — SOURCE DE VÉRITÉ<br/>Activités · récupération · poids · santé sportive"]
-        INT["Intervals.icu — analyse dérivée<br/>Courbes de puissance · charge"]
-        METH["Base méthodologique<br/>Études · modèles d'entraînement · règles de décision"]
-    end
-
-    CR["CoachRaymond<br/>Analyse et décision<br/>Pas de stockage durable des données athlète"]
-
-    subgraph OUTPUT["Plan et exécution"]
-        direction TB
-        VALID["Validation de l'athlète"]
-        CAL["Intervals.icu<br/>Calendrier et séances structurées"]
-        ZW["Zwift<br/>Entraînement indoor"]
-        OUT["Compteur Garmin<br/>Entraînement outdoor"]
-    end
-
-    GAR -->|"Synchronisation des activités"| INT
-    ATH -->|"Objectifs et retours"| CR
-    GAR -->|"Données de référence à la demande"| CR
-    INT -->|"Indicateurs complémentaires"| CR
-    METH -->|"Méthodes de coaching"| CR
-    CR -->|"Plan et séances proposés"| VALID
-    VALID -->|"Plan approuvé"| CAL
-    CAL -->|"Si synchronisation ou export disponible"| ZW
-    CAL -->|"Si synchronisation ou export disponible"| OUT
-
-    classDef master fill:#23683A,stroke:#174A28,color:#fff,stroke-width:3px
-    classDef coach fill:#0D5E9B,stroke:#094875,color:#fff,stroke-width:3px
-    class GAR master
-    class CR coach
-```
-
-CoachRaymond est au centre du système, mais ne devient jamais le référentiel de l'athlète. Il consulte Garmin en priorité, complète l'analyse avec les indicateurs calculés par Intervals.icu, puis propose un plan. Après validation, les séances sont conservées dans le calendrier externe et diffusées lorsque les intégrations le permettent. Les activités effectuées reviennent dans Garmin, puis alimentent les analyses complémentaires. Les objectifs ou décisions que Garmin ne permet pas de conserver sont placés dans un référentiel externe adapté, choisi explicitement, en dehors du chat.
-
-Cette configuration est un **exemple**, pas une dépendance. Voir [l'architecture de référence](examples/configuration-auteur.md). Aucun historique personnel ni résultat de test médical de l'auteur n'est publié dans ce kit.
 
 ## Règles impératives de confidentialité
 

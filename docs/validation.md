@@ -17,3 +17,7 @@ Valider le référentiel maître externe, les appuis externes complémentaires, 
 ## Expérimentation prédictive
 
 Fixer la cible avant analyse, les exclusions, la baseline (dernière mesure compatible, moyenne récente), la période d'entraînement puis le holdout chronologique et le seuil d'intérêt décisionnel. Aucun regroupement qui mélange futur et passé, pas de fuite par imputation ou normalisation. Rapporter MAE, biais, intervalle d'incertitude, couverture et raisons d'abstention. Si trop peu de labels fiables : non évaluable. Ne pas automatiser une prescription à partir d'une prédiction seule.
+
+## Vérification du démarrage novice et du suivi
+
+Vérifier le parcours du [guide](guide-demarrage.md) en simulation à partir de données synthétiques : explication des notions, décision de test FTP ou alternative appropriée, proposition du rythme de suivi, absence de rappels non validés ou obsolètes, bilan de phase et écriture externe explicitement approuvée. Les scénarios documentés ne constituent pas une preuve d'exécution ou d'efficacité physiologique.

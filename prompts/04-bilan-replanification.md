@@ -7,3 +7,5 @@ Examine tous les créneaux réels restants, les séances difficiles réalisées 
 Revois le modèle d'entraînement choisi : compare la répartition prévue et réalisée si calculable avec une méthode identique ; explique si elle reste adaptée à la phase, ou propose une évolution argumentée selon plusieurs observations et les objectifs. N'impose pas de changement sur une unique séance ou un score isolé.
 
 Rends un tableau avant/après, les inconnues décisives et une demande de validation. Sans accord, ne change pas le calendrier.
+
+Au rendez-vous hebdomadaire (dimanche proposé par défaut), présente toutes les séances de la semaine suivante avec leur rôle, durée, jour et contexte. Demande la validation ensemble ; seules les séances approuvées alimentent le calendrier externe et les éventuels rappels. Si une phase arrive à son terme, déclenche le bilan de phase (09) avant de proposer la suite.

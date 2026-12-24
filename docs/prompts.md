@@ -6,7 +6,7 @@ Copiez le [prompt de démarrage unique](../BOOTSTRAP.md) dans votre environnemen
 
 ## Configuration manuelle (solution de repli)
 
-Le fichier 00 est l'instruction permanente. Les fichiers 01 à 08 sont des demandes à adresser à **votre propre agent** selon le besoin. N'installez pas tous les prompts comme instructions permanentes : ils ont des déclencheurs différents. Le coach doit disposer des documents méthodologiques et consulter le profil et la dernière décision validée dans les référentiels externes désignés. Il ne conserve pas de copie durable de ces données dans sa mémoire propre. Si les documents ne sont pas accessibles, fournissez-les explicitement. Les liens ne donnent pas accès à vos comptes. Choisissez une source de vérité externe principale et un référentiel externe complémentaire uniquement pour les catégories qu'elle ne couvre pas ; voir [architecture](architecture.md).
+Le fichier 00 est l'instruction permanente. Les fichiers 01 à 09 sont des demandes à adresser à **votre propre agent** selon le besoin. N'installez pas tous les prompts comme instructions permanentes : ils ont des déclencheurs différents. Le coach doit disposer des documents méthodologiques et consulter le profil et la dernière décision validée dans les référentiels externes désignés. Il ne conserve pas de copie durable de ces données dans sa mémoire propre. Si les documents ne sont pas accessibles, fournissez-les explicitement. Les liens ne donnent pas accès à vos comptes. Choisissez une source de vérité externe principale et un référentiel externe complémentaire uniquement pour les catégories qu'elle ne couvre pas ; voir [architecture](architecture.md).
 
 | Prompt | Quand l'utiliser | Résultat |
 |---|---|---|
@@ -20,13 +20,16 @@ Le fichier 00 est l'instruction permanente. Les fichiers 01 à 08 sont des deman
 | [07 — Références physiologiques](../prompts/07-references-physiologiques.md) | Incohérences, séances faciles, changement de matériel | Registre, hypothèses et options à valider |
 | [08 — Challenge et validation](../prompts/08-challenge-validation.md) | Audit des recommandations ou des intégrations | Écarts, tests et décision de mise en service |
 
+| [09 — Bilan de phase](../prompts/09-bilan-phase.md) | Fin de phase ou changement durable | Critères de sortie, décision argumentée et proposition de phase suivante |
+
 ## Exemple d'utilisation
 
 1. Après l'initialisation, demander un audit puis un programme de préparation (02 et 03). Valider le plan avant de le considérer actif.
 2. Demander son bilan chaque semaine (04), dire « GO » pour la séance du jour (05) ou demander une analyse après une séance (06).
 3. Signaler une difficulté ou une séance trop facile pour réévaluer les références (07) ; demander un audit avant une nouvelle capacité (08). L'agent sélectionne et lit lui-même le prompt correspondant si GitHub est accessible.
-4. Mettre à jour le profil et le registre dans leurs référentiels externes, avec les seules valeurs confirmées et après validation. Ne pas recopier une ancienne FTP dans toutes les plateformes ni transformer une estimation en mesure.
+4. À la fin de chaque phase, effectuer un bilan approfondi (09) et valider la suite. La routine proposée est un bilan le dimanche, un rappel le matin des séances approuvées et, si souhaité, une pesée hebdomadaire au jour et à l'heure choisis.
+5. Mettre à jour le profil et le registre dans leurs référentiels externes, avec les seules valeurs confirmées et après validation. Ne pas recopier une ancienne FTP dans toutes les plateformes ni transformer une estimation en mesure.
 
 Le résultat normal est une **proposition**, pas une écriture. Si l'agent ne peut pas accéder à une source ou créer un entraînement exportable, il doit le dire et produire un format textuel exploitable. Un rappel ou une synchronisation nécessite une capacité effectivement disponible et configurée.
 
-Voir aussi [approches d'entraînement](approches-entrainement.md), [méthodologie](methodologie.md), [architecture](architecture.md), [profil](../templates/profil-athlete.md), [registre](../templates/registre-references.md) et [scénarios de test](../tests/scenarios.md).
+Voir aussi [guide de démarrage](guide-demarrage.md), [approches d'entraînement](approches-entrainement.md), [méthodologie](methodologie.md), [architecture](architecture.md), [profil](../templates/profil-athlete.md), [registre](../templates/registre-references.md) et [scénarios de test](../tests/scenarios.md).
