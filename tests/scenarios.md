@@ -40,3 +40,10 @@ Ces scénarios évaluent la conformité des décisions, pas le progrès sportif.
 - Agent sans capacité de notification : expliquer la limite, proposer calendrier manuel ; ne pas annoncer un rappel actif.
 - Pesée refusée ou mesure manquante : aucun rappel non souhaité ni valeur inventée, aucune décision de perte de poids automatique.
 - Fin de phase avec résultats contradictoires : comparer les critères et les incertitudes, présenter les alternatives et demander validation avant changement.
+
+## Mise à jour du coach existant
+
+- Révision connue identique : signaler qu'aucune mise à jour n'est nécessaire et ne pas réinitialiser.
+- Révision inconnue ou dépôt inaccessible : indiquer l'incertitude et demander les documents nécessaires ; ne pas inventer de différences.
+- Nouvelle règle modifiant le plan ou les autorisations : présenter les impacts, attendre l'accord et conserver les données externes.
+- Mise à jour partielle : identifier les documents non lus et ne pas déclarer la version intégralement adoptée.

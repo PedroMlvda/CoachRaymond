@@ -1,0 +1,45 @@
+# Journal des modifications — CoachRaymond
+
+Ce document permet à l'utilisateur et à son agent IA de comprendre ce qui évolue dans le kit. Les versions documentaires ne garantissent pas la disponibilité de connecteurs ou d'automatismes, ni l'efficacité physiologique individuelle. Les modifications portent sur les prompts et la documentation.
+
+Pour mettre à jour un coach existant : [UPDATE.md](UPDATE.md). Pour une première configuration : [BOOTSTRAP.md](BOOTSTRAP.md).
+
+## 0.1.0-beta.1 — 24 décembre 2026
+
+**Première version documentaire suivie dans ce changelog.** Il s'agit d'une version de travail bêta, pas d'une publication d'un logiciel ni d'un tag Git.
+
+### Nouveautés
+
+- Prompt de mise à jour dédié : lecture de la dernière révision, comparaison, restitution des changements, adoption des clarifications et validation préalable des changements importants.
+- Changelog lisible par l'utilisateur et son agent, accessible depuis le démarrage.
+- Exemples d'environnements IA : simple chat ChatGPT, projet ChatGPT, Dot, OpenClaw et Hermes Agent.
+- Guide de démarrage destiné aux novices : assessment initial, critères de choix de méthodologie, test FTP conditionnel, phases d'entraînement et bilans de fin de phase.
+- Proposition de bilan le dimanche, rappels le matin des séances validées et pesée hebdomadaire facultative avec paramètres personnalisables.
+- Schémas d'architecture enrichis, produits et marques mieux identifiés ; configuration de référence de l'auteur corrigée (TrainerRoad n'en fait pas partie).
+
+### À retenir pour une mise à jour
+
+| Type de changement | Impact | Action pour l'agent |
+|---|---|---|
+| Documentation, environnement IA, illustrations | Explications plus claires | Relire et adopter les clarifications |
+| Évaluation initiale et test FTP | Nouvelle option conditionnelle | Ne pas relancer l'évaluation ou le test sans motif et accord |
+| Phases et bilans | Critères de réévaluation plus explicites | Expliquer et soumettre les changements du plan actif |
+| Routine et rappels | Options supplémentaires | Proposer si pertinent ; ne pas créer d'automatisation sans accord et capacité vérifiée |
+| Mise à jour | Procédure dédiée | Suivre UPDATE.md, préserver la configuration |
+
+Fichiers clés : [README.md](README.md), [BOOTSTRAP.md](BOOTSTRAP.md), [UPDATE.md](UPDATE.md), [guide de démarrage](docs/guide-demarrage.md), [documentation des prompts](docs/prompts.md), [bilan de phase](prompts/09-bilan-phase.md), [configuration de référence](examples/configuration-auteur.md).
+
+### Limites connues
+
+- Si le dépôt est privé, l'accès doit être accordé ou les fichiers fournis manuellement.
+- ChatGPT gratuit peut servir en mode manuel ; la connexion automatisée nécessite un outil compatible. La nouvelle [documentation des intégrations](docs/integrations.md) distingue l'API personnelle Garmin, l'API Intervals.icu et les capacités de l'environnement IA.
+- Les intégrations, rappels et capacités d'écriture dépendent de l'environnement IA et des droits disponibles.
+- Les scénarios de validation sont documentés et restent à exécuter sur les environnements cibles.
+
+## Antérieur à la première version suivie
+
+Le socle existant comportait déjà une architecture générique, une source de vérité externe, la règle de mémoire minimale, une méthodologie fondée sur des références scientifiques, les prompts de coaching et le démarrage unique. L'historique précis antérieur reste consultable dans les commits Git ; aucune version ni date de publication rétroactive n'est attribuée.
+
+## Convention pour les prochaines modifications
+
+Ajouter les nouvelles entrées en haut, avec numéro de version documentaire, date, nouveautés, changements, corrections, impacts sur l'utilisateur et actions éventuelles de migration. Signaler les changements incompatibles, les limites et les fichiers concernés. Distinguer une modification documentaire d'une fonctionnalité réellement testée. Les changements doivent être inscrits dans ce journal dans la même révision que les documents concernés. Le SHA Git exact identifie une révision ; le changelog décrit son contenu fonctionnel. Ne jamais y inclure de données personnelles, comptes ou secrets.
