@@ -4,7 +4,7 @@
 
 ## Deux modes à distinguer : Chat manuel et Agent connecté
 
-**Mode Chat (conversation seule, sans outil d'intégration) :** une conversation ChatGPT gratuite peut suivre les prompts et analyser les exports de données fournis par l'utilisateur (sous réserve des limites d'utilisation). Les exports manuels sont nécessaires : l'utilisateur récupère les activités et mesures pertinentes dans ses plateformes, transmet les fichiers au coach, puis reporte les séances validées dans son calendrier externe. Il n'y a ni synchronisation API automatique ni rappel autonome garanti. Ni la lecture d'un dépôt GitHub ni un prompt ne suffisent à créer un accès authentifié à vos comptes sportifs.
+**Mode Chat (conversation seule, sans outil d'intégration) :** une conversation ChatGPT gratuite peut suivre les prompts et analyser les exports de données fournis par l'utilisateur (sous réserve des limites d'utilisation). Les exports manuels sont nécessaires : l'utilisateur récupère les activités et mesures pertinentes dans ses plateformes, transmet les fichiers au coach, puis reporte les séances validées dans son calendrier externe et sauvegarde le dossier de continuité privé (fichier local, Drive, OneDrive, Notion ou équivalent). Voir [procédure manuelle](continuite.md). Il n'y a ni synchronisation API automatique ni rappel autonome garanti. Ni la lecture d'un dépôt GitHub ni un prompt ne suffisent à créer un accès authentifié à vos comptes sportifs.
 
 **Mode Agent connecté (ou environnement disposant d'outils équivalents) :** pour une lecture ou une écriture automatisée via API, il faut un environnement muni d'un outil ou connecteur compatible, configuré et autorisé. Un agent Dot, OpenClaw ou Hermes peut être candidat selon son environnement et ses outils ; le nom de l'agent ne garantit pas sa compatibilité. La documentation OpenAI sur les connexions MCP personnalisées indique une disponibilité sur ChatGPT Business et Enterprise/Edu sur le web. Les applications et plugins publiés ont leurs propres conditions d'accès ; aucun connecteur Garmin Connect ou Intervals.icu directement utilisable depuis ChatGPT gratuit n'a été vérifié ici.
 
@@ -38,3 +38,13 @@ Intervals.icu documente une API pour accéder à son compte personnel, avec une 
 | Agent avec rappels | L'environnement doit aussi disposer d'une capacité de planification et de notification réellement testée. |
 
 Dans tous les modes, les données restent référencées dans les sources externes. Aucun abonnement ni environnement n'est présenté comme une solution connectée validée tant que les fonctions nécessaires n'ont pas été testées.
+
+## État de qualification
+
+| Environnement / mode | Statut du kit | Limite |
+|---|---|---|
+| ChatGPT conversation/projet, exports | Possible en principe ; parcours complet non testé | Données et dossier transmis manuellement |
+| Dot, OpenClaw, Hermes ou autre agent équipé | Candidats ; intégrations non testées ici | Vérifier API, droits, outils, lecture/écriture et rappels séparément |
+| Chat sans outil d'intégration | API automatique non disponible dans ce mode | Exports et sauvegarde manuelle |
+
+Une fonction ne devient « testée » qu'avec un résultat daté indiquant environnement, modèle/version, révision du kit, outils, fonctions, résultat et limites. Voir [validation](validation.md) et [fiche d'essai](../tests/fiche-essai.md).

@@ -4,7 +4,7 @@ CoachRaymond utilise des principes étayés par les sciences de l'endurance et u
 
 ## Source de vérité externe et mémoire minimale
 
-Les règles complètes de provenance, priorité, conservation et validation se trouvent dans [architecture](architecture.md#source-de-vérité-externe-et-mémoire-minimale). Elles s'appliquent à toutes les décisions d'entraînement ci-dessous : relire les références externes autorisées et datées, signaler les conflits et les données manquantes, ne pas substituer un souvenir de chat à la source maître, et ne pérenniser les décisions qu'à l'extérieur de l'agent après accord et vérification.
+Les règles complètes de provenance, priorité, conservation et validation se trouvent dans [architecture](architecture.md#source-de-vérité-externe-et-mémoire-minimale). Elles s'appliquent à toutes les décisions d'entraînement ci-dessous : relire les références externes autorisées et datées, signaler les conflits et les données manquantes, ne pas substituer un souvenir de chat à la source maître, et ne pérenniser les décisions qu'à l'extérieur de l'agent après accord et vérification. Le [dossier de continuité](continuite.md) conserve les raisons, les critères et les versions validées, sans dupliquer les mesures.
 
 ## Choix de la méthode après l'audit initial
 
@@ -51,7 +51,7 @@ Distinguer facilité intentionnelle (endurance/récupération), dose insuffisant
 
 La durabilité concerne la dégradation des capacités lors d'un effort prolongé [7–8]. Dans les séances déjà adaptées à l'objectif, comparer fenêtres tôt/tard pré-déclarées à charge externe, cadence et conditions comparables après stabilisation ; documenter précharge, pauses, apports, température, ventilation et couverture. Rapporter séparément dérive, ressenti, et capacité à réaliser un bloc après précharge. Aucun seuil universel du découplage, aucune conversion en perte de FTP, aucune extrapolation d'une séance courte à une longue épreuve.
 
-Les prédictions sont expérimentales. Une cible observable, définie avant l'effort (ex. FC stabilisée sur un bloc comparable), doit dépasser des baselines simples lors d'une validation chronologique sans fuite de données, puis d'une observation silencieuse. Les erreurs, biais, couverture, incertitude et abstention comptent ; prédire un proxy n'est pas prouver un bénéfice de prescription [9–10]. Pas de modèle ML ni prévision de FTP à long terme par défaut.
+Une description prudente sur observations comparables est possible sans modèle prédictif ; un calcul automatisé reproductible doit être qualifié séparément (méthode, couverture, validation des résultats). Les prédictions sont expérimentales. Une cible observable, définie avant l'effort (ex. FC stabilisée sur un bloc comparable), doit dépasser des baselines simples lors d'une validation chronologique sans fuite de données, puis d'une observation silencieuse. Les erreurs, biais, couverture, incertitude et abstention comptent ; prédire un proxy n'est pas prouver un bénéfice de prescription [9–10]. Pas de modèle ML ni prévision de FTP à long terme par défaut.
 
 ## Références ciblées
 

@@ -6,13 +6,24 @@ Trois niveaux distincts : 1) comportement de l'agent sur scénarios synthétique
 - V1 : instructions, profil, références horodatées, provenance, replanification, comparaison de blocs et validations.
 - V2 : connecteurs autorisés lecture seule ; inventaire de la sémantique des séries et rapprochement des activités ; réutilisation des métriques existantes.
 - V3 : diffusion de séances avec approbation bornée, reçu et procédure de retour arrière.
-- Expérimental : durabilité descriptive puis prédiction de cible proche uniquement après contrôle de la qualité, droits et bénéfice.
+- Durabilité : description prudente possible sur données comparables ; calcul reproductible à qualifier ; prédiction expérimentale distincte.
 
 Les travaux antérieurs ont démontré sur données synthétiques un prototype de calcul d'IF contextualisé, rapprochement, qualité temporelle, comparaison et proposition d'adaptation. Les tests logiciels synthétiques ne valident ni registre réel, ni connecteurs, ni performance sportive. CoachRaymond reprend les **contrats et principes**, pas le code privé ou les fichiers de l'agent antérieur. Les seuils de tolérance du prototype (espacement, durée, cadence, température, etc.) sont des paramètres techniques à challenger, jamais des normes universelles.
 
-## Avant toute activation
+## Qualification progressive
 
-Valider le référentiel maître externe, les appuis externes complémentaires, le profil, la référence applicable, les permissions et la complétude, le format, la méthode de calcul et les paramètres. Vérifier qu'une nouvelle session reconstitue son contexte depuis les référentiels externes et que les données durables ne dépendent pas de la mémoire de l'agent. Tester les [cas synthétiques](../tests/scenarios.md), puis un lot réel minimal seulement si les droits sont établis. Comparer à une lecture humaine/des métriques de référence, inspecter les abstentions. Faire une observation silencieuse sans écriture ; décider avant activation à partir d'une grille d'acceptation. Versionner code/règles et proposer un diff ciblé ; sauvegarder uniquement les cibles modifiées et vérifier les empreintes. Arrêter et restaurer le lot en cas d'échec. Ne pas réécrire les historiques.
+| Niveau | Prérequis avant usage |
+|---|---|
+| Manuel | Profil et contexte suffisants pour la décision, dossier externe, données fournies et limites explicites ; aucun capteur, FTP, HRV ou historique complet obligatoire. |
+| Lecture connectée | Droits, accès réel, fraîcheur, format, provenance, qualité, dédoublonnage ; comparer à une lecture humaine ou à la source, en observation sans écriture. |
+| Écriture et rappels | Accord borné, cible/version/fuseau corrects, essai contrôlé, reçu et relecture ; gérer erreurs et doublons. Ne pas répéter aveuglément une écriture dont le résultat est inconnu. |
+| Prédiction | Protocole expérimental distinct (ci-dessous), sans automatisation de prescription. |
+
+Une donnée manquante bloque seulement la conclusion qu'elle rend indéfendable ; ne bloque pas une explication générale. Pour une intégration, tester les scénarios synthétiques puis un lot réel minimal seulement si les droits sont établis. Avant une écriture, sauvegarder les seules cibles modifiées si possible, proposer un diff, vérifier les résultats ; en cas d'échec partiel, interrompre, relire et réconcilier avant toute nouvelle action ou restauration autorisée. Ne pas réécrire les historiques.
+
+## Bêta-test reproductible
+
+Le [parcours de validation](../tests/parcours-beta.md) fixe les entrées, critères et actions interdites. Enregistrer les observations via la [fiche d'essai](../tests/fiche-essai.md) ; répéter certains parcours, faire relire les réponses et actions par une personne. Une violation de sécurité, confidentialité ou écriture non autorisée est bloquante indépendamment des autres réussites. Les scénarios ne sont pas un programme exécutable ni une preuve de compatibilité. Aucun résultat de parcours complet n'est publié à ce stade. Le kit vise initialement les cyclistes amateurs adultes en pratique d'endurance ; pour une situation médicale, reprise après problème de santé ou besoin de prise en charge spécialisée, recourir à un professionnel qualifié. Les règles de sécurité s'appliquent même en mode manuel.
 
 ## Expérimentation prédictive
 

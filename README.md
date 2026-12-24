@@ -16,7 +16,7 @@ Si tu ne peux pas accéder au dépôt, demande-moi les fichiers
 nécessaires plutôt que d'inventer leur contenu.
 ```
 
-- **Chat sans connecteur :** coaching manuel à partir de vos exports.
+- **Chat sans connecteur :** exports sportifs et [dossier de continuité privé](docs/continuite.md) conservé par vous (fichier local, Drive, OneDrive, Notion, etc.).
 - **Agent connecté :** intégrations et rappels possibles uniquement si les capacités, les droits et les accès sont vérifiés.
 
 [Guide de démarrage pas à pas](docs/guide-demarrage.md) · [Intégrations et prérequis](docs/integrations.md)
@@ -36,7 +36,7 @@ Exécutez le [Health Check](docs/health-check.md) régulièrement, par exemple u
 
 | Sujet | Consulter |
 |---|---|
-| Philosophie, données et échanges entre outils | [Architecture](docs/architecture.md) |
+| Philosophie, données et échanges entre outils | [Architecture](docs/architecture.md) · [Continuité et traçabilité](docs/continuite.md) |
 | Approches, phases et choix de stratégie | [Méthodologie](docs/methodologie.md) · [Approches d'entraînement](docs/approches-entrainement.md) |
 | Déroulement du coaching et exemples | [Guide de démarrage](docs/guide-demarrage.md) · [Catalogue des prompts](docs/prompts.md) |
 | Exemple réel de configuration technique, sans données personnelles | [Configuration de référence de l'auteur](examples/configuration-auteur.md) |
@@ -45,6 +45,8 @@ Exécutez le [Health Check](docs/health-check.md) régulièrement, par exemple u
 
 ## État du projet
 
-Le projet est en phase bêta : un kit de prompts et de documentation, pas un service hébergé, un connecteur opérationnel ou un logiciel médical. Lisez le [journal des modifications](CHANGELOG.md). Les intégrations et automatismes doivent être validés séparément.
+Le projet est en phase bêta : un kit de prompts et de documentation, pas un service hébergé, un connecteur opérationnel ou un logiciel médical. Lisez le [journal des modifications](CHANGELOG.md). Les instructions décrivent le comportement attendu ; leur respect dépend du modèle et des outils disponibles. Les intégrations et automatismes doivent être qualifiés séparément.
 
 **Confidentialité :** ne publiez aucune donnée personnelle, activité réelle, donnée de santé, clé API ou configuration privée, y compris dans les issues et pull requests. Consultez les [règles complètes](docs/confidentialite.md).
+
+**Licence :** [CC BY-NC 4.0](LICENSE) pour les contenus originaux du kit ; partage et adaptation non commerciaux avec attribution à CoachRaymond, lien vers la licence et indication des changements. Aucun usage commercial sans autorisation séparée. Les éléments tiers conservent leurs droits propres ([portée](docs/confidentialite.md#licence)).

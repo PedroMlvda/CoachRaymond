@@ -1,6 +1,6 @@
 # Contribuer à CoachRaymond
 
-Avant toute contribution, lire les [règles de confidentialité](docs/confidentialite.md). Le dépôt est public et ne doit recevoir aucune donnée d'athlète ou d'accès privé, même anonymisée. Toute demande de support ou exemple de comportement doit rester synthétique.
+Avant toute contribution, lire les [règles de confidentialité](docs/confidentialite.md). Le dépôt est public et ne doit recevoir aucune donnée d'athlète ou d'accès privé, même anonymisée. Toute demande de support ou exemple de comportement doit rester synthétique. Les contributions originales au kit sont proposées sous [CC BY-NC 4.0](LICENSE) ; ne soumettre que des contenus dont vous détenez les droits nécessaires.
 
 ## Organisation du dépôt
 
@@ -8,7 +8,7 @@ Avant toute contribution, lire les [règles de confidentialité](docs/confidenti
 |---|---|
 | [`prompts/`](prompts/) | Prompts d'amorçage, maintenance et coaching ; les fichiers numérotés 00–09 suivent le cycle opérationnel. |
 | [`docs/`](docs/) | Guides, architecture, méthodologie, intégrations, confidentialité et validation. |
-| [`templates/`](templates/) | Schémas de profil d'athlète et registre de références, à compléter hors du dépôt. |
+| [`templates/`](templates/) | Modèles de continuité, profil et registre, à compléter hors du dépôt. |
 | [`examples/`](examples/) | Architectures et exemples de configuration sans données d'athlète. |
 | [`tests/`](tests/) | Scénarios de validation synthétiques. |
 | [`assets/`](assets/) | Schémas et sources des illustrations. |

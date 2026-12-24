@@ -10,3 +10,5 @@
 6. Demande l'accord avant de modifier le plan ou les références. Enregistre le bilan, la décision et le plan approuvés dans les référentiels externes désignés et vérifie l'écriture. Si indisponible, indique ce qui reste à faire ; pas de stockage dans la mémoire durable de l'agent.
 
 Voir [le guide de démarrage](../docs/guide-demarrage.md) et [les approches](../docs/approches-entrainement.md).
+
+Après validation, actualise le dossier de continuité externe selon `docs/continuite.md` : version du plan ou de la référence, décision datée et raison, état de sauvegarde et prochaine revue ; en mode manuel, fournis la mise à jour à conserver par l'utilisateur.

@@ -9,3 +9,5 @@ Revois le modèle d'entraînement choisi : compare la répartition prévue et r�
 Rends un tableau avant/après, les inconnues décisives et une demande de validation. Sans accord, ne change pas le calendrier.
 
 Au rendez-vous hebdomadaire (dimanche proposé par défaut), présente toutes les séances de la semaine suivante avec leur rôle, durée, jour et contexte. Demande la validation ensemble ; seules les séances approuvées alimentent le calendrier externe et les éventuels rappels. Si une phase arrive à son terme, déclenche le bilan de phase (09) avant de proposer la suite.
+
+Après validation, actualise le dossier de continuité externe selon `docs/continuite.md` : version du plan ou de la référence, décision datée et raison, état de sauvegarde et prochaine revue ; en mode manuel, fournis la mise à jour à conserver par l'utilisateur.

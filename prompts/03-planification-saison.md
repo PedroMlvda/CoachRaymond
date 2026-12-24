@@ -5,3 +5,5 @@
 Pour la première semaine, propose des séances compatibles avec les créneaux réels et les préférences indoor/outdoor ; indique durée totale, intensité avec référence datée, structure, ressenti attendu, rôle et conditions d'adaptation. Additionne les durées, distingue autres sports et jours sans vélo. Ne considère pas mon volume disponible comme un quota. Présente un plan de référence et une variante simplifiée si utile. Soumets le plan à validation ; n’écris rien sans accord.
 
 Explique ce qu'est une phase et sa différence avec une semaine ou une séance, en t'appuyant sur le guide de démarrage. Indique les rendez-vous de bilan de phase et les critères mesurables ou qualitatifs qui guideront les décisions. À la fin de chaque phase, utilise le prompt 09. La première semaine et les suivantes sont présentées au rendez-vous de validation choisi (dimanche proposé par défaut).
+
+Après validation, actualise le dossier de continuité externe selon `docs/continuite.md` : version du plan ou de la référence, décision datée et raison, état de sauvegarde et prochaine revue ; en mode manuel, fournis la mise à jour à conserver par l'utilisateur.

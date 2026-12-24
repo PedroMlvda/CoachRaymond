@@ -4,6 +4,16 @@ Ce document permet à l'utilisateur et à son agent IA de comprendre ce qui évo
 
 Pour configurer : [BOOTSTRAP](prompts/BOOTSTRAP.md). Pour maintenir le coach : [HEALTHCHECK](prompts/HEALTHCHECK.md), [UPDATE](prompts/UPDATE.md) et [REALIGN](prompts/REALIGN.md).
 
+## 0.1.0-beta.3 — 24 décembre 2026
+
+- **Continuité** : deux rôles de source de vérité, dossier privé minimal et journal de décisions approuvées, sauvegarde manuelle en Chat ou écriture vérifiée en Agent. Reprise sans entretien complet si les données nécessaires sont disponibles.
+- **Amorçage** : noyau court, chargement progressif, paquet manuel documenté et reçu d'adoption explicite, y compris si partielle.
+- **Qualité** : qualification séparée du coaching manuel, de la lecture, de l'écriture/rappels et de la prédiction ; verdict de séance à quatre états, qualité de mesure distincte de la source canonique, durabilité descriptive distincte des prédictions.
+- **Bêta-test** : exemple synthétique de dialogue/reprise, cinq parcours à exécuter, fiche de résultat et défaillances d'intégration. Aucune compatibilité ni efficacité sportive nouvellement démontrée.
+- **Licence** : CC BY-NC 4.0 pour les contenus originaux, droits tiers exclus, usage commercial soumis à autorisation séparée.
+
+**Impact utilisateur :** lancer [UPDATE](prompts/UPDATE.md), choisir ou compléter le [dossier de continuité](docs/continuite.md) à partir des informations déjà validées, puis tester une reprise en conversation neuve. Ne pas réinitialiser ni modifier le plan ou les permissions sans accord. Les accords tactiques automatiques ne sont pas introduits.
+
 ## 0.1.0-beta.2 — 24 décembre 2026
 
 - **Health Check** : diagnostic récurrent en lecture seule, comparaison de versions et contrôle de fidélité aux règles sur les décisions observables ; les écarts sont priorisés et séparés des doutes et points non vérifiables.

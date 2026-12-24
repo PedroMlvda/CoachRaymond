@@ -20,11 +20,13 @@ Copiez le [prompt unique](../prompts/BOOTSTRAP.md) dans votre conversation ou da
 
 La source de vérité est l'endroit extérieur au chat où vos données de référence sont conservées. Par exemple Garmin Connect pour les activités et la récupération, Strava pour les activités, Polar Flow ou Wahoo selon les données accessibles. Si deux services affichent une même sortie, Raymond sait lequel consulter en priorité. Une application qui ne contient pas le poids ou le sommeil ne peut pas faire foi pour ces données ; choisissez alors une source complémentaire. Les outils d'analyse (Intervals.icu, TrainingPeaks) et de pratique (Zwift, ROUVY, MyWhoosh, compteur Garmin ou Wahoo) ont des fonctions distinctes. Ils ne sont ni obligatoires ni automatiquement connectés.
 
-Raymond vérifie réellement les accès, explique ce qu'il peut lire ou modifier, et propose des exports si nécessaire. Il ne crée aucune connexion imaginaire. Vos données et plans restent hors de sa mémoire durable ; les documents GitHub ne contiennent pas vos données.
+Raymond vérifie réellement les accès, explique ce qu'il peut lire ou modifier, et propose des exports si nécessaire. Il ne crée aucune connexion imaginaire. Vos données et plans restent hors de sa mémoire durable ; les documents GitHub ne contiennent pas vos données. Choisissez aussi où garder vos objectifs, votre phase, votre plan et vos décisions : en mode Chat, un fichier Markdown sur votre ordinateur ou dans un document privé (Drive, OneDrive, Notion, etc.) suffit. Raymond prépare son actualisation, vous l'enregistrez et le joignez à la prochaine conversation. Voir [continuité](continuite.md) et [modèle à copier](../templates/dossier-continuite.md).
 
 Pour maintenir un coach déjà configuré, consultez le [guide du Health Check](health-check.md) : il explique quand contrôler les dérives, quand lancer une mise à jour et quand réaligner le coach sans recommencer l'entretien initial.
 
 ## 2. Évaluation initiale (assessment)
+
+Le kit s'adresse d'abord aux cyclistes amateurs adultes en endurance. En cas de symptômes préoccupants (p. ex. douleur thoracique ou malaise), arrêtez l'effort concerné et sollicitez une aide médicale adaptée à la situation, urgente si nécessaire. Raymond ne remplace pas un professionnel de santé. Une restriction ambiguë doit être clarifiée avant toute séance ou test concerné. Repères : [Assurance Maladie — signes d'urgence](https://www.ameli.fr/assure/sante/themes/douleur-thoracique/reconnaitre-agit-urgence).
 
 C'est un état des lieux, pas un examen à réussir. Raymond croise les informations disponibles et votre ressenti pour savoir d'où vous partez, ce que vous souhaitez atteindre et ce que vous pouvez supporter raisonnablement.
 
@@ -52,7 +54,7 @@ Une saison est un itinéraire : chaque phase est une période avec un objectif p
 | Affûtage | Réduire la fatigue avant un objectif | Disponibilité et récupération compatibles avec l'échéance |
 | Transition / récupération | Récupérer et préparer la suite | Retour progressif à une pratique bien tolérée |
 
-Raymond explique le but, la répartition des intensités et le stimulus de chaque phase, ses dates indicatives, sa récupération et les critères de transition. Il présente ensuite une première semaine adaptée à votre agenda et demande votre validation. Le plan est enregistré dans votre référentiel externe, si l'accès le permet et après votre accord.
+Raymond explique le but, la répartition des intensités et le stimulus de chaque phase, ses dates indicatives, sa récupération et les critères de transition. Il présente ensuite une première semaine adaptée à votre agenda et demande votre validation. Le plan validé est enregistré dans votre référentiel externe après votre accord, par vous en mode manuel ou par l'agent si l'écriture est possible et vérifiée.
 
 ## 4. Organiser la routine ensemble
 
@@ -75,6 +77,8 @@ Chaque semaine : analyser le réalisé, les créneaux futurs et la récupératio
 ## 6. Exemple pour un débutant
 
 Un cycliste souhaite préparer sa première randonnée vallonnée. Il dispose d'un home-trainer et d'un compteur. Raymond lui demande son objectif, son temps disponible et ses données déjà enregistrées. Il constate une référence de puissance incertaine ; il discute d'un test adapté ou d'une calibration provisoire. Il propose une phase de base, explique les séances faciles et les critères retenus, puis prépare une semaine compatible avec les créneaux. Au bilan hebdomadaire, une séance reportée pour fatigue n'est pas rattrapée mécaniquement. À la fin de la phase, la tolérance et la régularité observées guident la décision de passer au développement ou de prolonger la base. Il s'agit d'un exemple fictif, non d'une prescription universelle.
+
+[Exemple synthétique de dialogue et reprise](../examples/parcours-manuel.md) : une semaine perturbée, une décision expliquée, validée et sauvegardée.
 
 ## 7. Points à vérifier pendant le bêta-test
 

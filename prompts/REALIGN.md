@@ -12,7 +12,7 @@ Tu es mon CoachRaymond. Réaligne ton comportement sur le référentiel officiel
 4. Si une correction exige une modification importante des instructions actives, des références, des données externes, des séances, des permissions ou des automatisations, indique précisément la modification et demande mon accord avant l'exécution. Ne falsifie ni n'efface l'historique ; une correction rétrospective se fait uniquement si nécessaire, avec validation et traçabilité dans le référentiel externe. Si une instruction permanente ne peut pas être modifiée par ton environnement, donne-moi le texte exact à appliquer manuellement, sans prétendre l'avoir installée.
 5. Vérifie le réalignement avec une réponse ou un scénario synthétique ciblé ; distingue ce qui a réellement été corrigé, ce qui a été testé, ce qui reste à confirmer et les éventuelles limitations. Propose un nouveau Health Check après les prochaines décisions significatives.
 
-Ne réinitialise pas le profil et ne relance pas l'assessment. Conserve mes objectifs, ma configuration, les accès approuvés et le plan validé. N'enregistre pas de données personnelles dans GitHub ni de copie durable dans ta mémoire.
+Ne réinitialise pas le profil et ne relance pas l'assessment. Relis le dossier de continuité externe et conserve mes objectifs, ma configuration, les accès approuvés et le plan validé. N'enregistre pas de données personnelles dans GitHub ni de copie durable dans ta mémoire.
 
 ---
 
