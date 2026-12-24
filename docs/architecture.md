@@ -1,5 +1,20 @@
 # Architecture et contrat des données
 
+Le cœur de CoachRaymond ne dépend d'aucun fabricant ni service. Il distingue les **rôles** (collecter les activités et la récupération, analyser les données, conserver le plan, exécuter les séances) des **produits** qui les remplissent. Le contrat commun décrit les données et opérations attendues, pas une API unique. Raymond vérifie les capacités réellement accessibles (lecture, écriture, import/export) et demande les accès nécessaires à chaque utilisateur. Un fournisseur peut être remplacé si ses fonctions sont couvertes, sans changer les principes de coaching. En l'absence de connecteur, des exports ou des saisies manuelles peuvent être utilisés ; les données manquantes restent inconnues.
+
+![Schéma générique : sources externes, coach au centre, validation, exécution et retour des activités](../assets/architecture-generique.svg)
+
+## Exemples de fournisseurs
+
+| Catégorie | Exemples de fournisseurs potentiels |
+|---|---|
+| Activités et récupération | Garmin Connect, Strava, Wahoo, Polar Flow, COROS, Suunto |
+| Analyse et planification | Intervals.icu, TrainingPeaks, GoldenCheetah |
+| Entraînement indoor | Zwift, ROUVY, MyWhoosh, TrainerRoad |
+| Matériel outdoor | Garmin Edge, Wahoo ELEMNT, montres Garmin/Polar/COROS, capteurs Magene ou autres |
+
+Ces noms illustrent l'ouverture de l'architecture ; ils **ne garantissent pas** des connecteurs, droits API ou formats d'export disponibles. Les fonctionnalités sont conditionnées par l'environnement de l'utilisateur.
+
 ## Source de vérité externe et mémoire minimale
 
 **CoachRaymond n'est pas une base de données : c'est un moteur de coaching.** Chaque utilisateur désigne un référentiel externe principal (Garmin Connect, Strava, Polar, Wahoo, Intervals.icu ou un autre service adapté) comme source de vérité pour ses données sportives. Ce choix dépend de la couverture réelle des données, des accès et des droits de traitement. Si une catégorie ne peut pas être conservée dans ce référentiel, désigner explicitement un référentiel externe complémentaire pour cette catégorie, jamais la mémoire du chat.

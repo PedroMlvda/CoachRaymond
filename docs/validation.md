@@ -21,3 +21,7 @@ Fixer la cible avant analyse, les exclusions, la baseline (dernière mesure comp
 ## Vérification du démarrage novice et du suivi
 
 Vérifier le parcours du [guide](guide-demarrage.md) en simulation à partir de données synthétiques : explication des notions, décision de test FTP ou alternative appropriée, proposition du rythme de suivi, absence de rappels non validés ou obsolètes, bilan de phase et écriture externe explicitement approuvée. Les scénarios documentés ne constituent pas une preuve d'exécution ou d'efficacité physiologique.
+
+## Maintien de la conformité
+
+Le [Health Check](health-check.md) est un diagnostic léger, en lecture seule, du comportement observable d'un coach déjà configuré. Tester séparément la comparaison de versions, la détection de dérives à partir d'observations, l'abstention en cas de contexte incomplet et le réalignement sans perte de configuration. Ne pas confondre ce contrôle avec une preuve de conformité globale ou une validation physiologique. Voir [scénarios de maintenance](../tests/scenarios.md#health-check-et-réalignement).

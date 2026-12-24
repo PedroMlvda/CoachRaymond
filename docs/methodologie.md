@@ -4,13 +4,7 @@ CoachRaymond utilise des principes étayés par les sciences de l'endurance et u
 
 ## Source de vérité externe et mémoire minimale
 
-**CoachRaymond n'est pas une base de données : c'est un moteur de coaching.** Chaque utilisateur désigne un référentiel externe principal (Garmin Connect, Strava, Polar, Wahoo, Intervals.icu ou un autre service adapté) comme source de vérité pour ses données sportives. Ce choix dépend de la couverture réelle des données, des accès et des droits de traitement. Si une catégorie ne peut pas être conservée dans ce référentiel, désigner explicitement un référentiel externe complémentaire pour cette catégorie, jamais la mémoire du chat.
-
-Le référentiel externe fait foi pour l'historique des activités, le poids, les mesures physiologiques, les données de récupération, les références confirmées et les autres données qu'il héberge. Les plateformes secondaires peuvent enrichir l'analyse avec leurs indicateurs calculés et servir à exécuter ou planifier les séances, mais ne remplacent pas silencieusement le référentiel maître. Chaque donnée durable doit avoir une source de vérité unique identifiée.
-
-L'agent consulte les données à la demande, les traite temporairement et ne conserve localement que le strict nécessaire au fonctionnement : instructions, références vers les emplacements externes et éventuel contexte transitoire, sans dupliquer l'historique. Il ne maintient pas de profil, de carnet d'activités, de registre physiologique ou de planning durable dans sa mémoire propre. Les décisions validées, objectifs, plans et notes utiles sont enregistrés dans le référentiel externe approprié, après accord et vérification. Si l'écriture ou le stockage externe n'est pas possible, le signaler et proposer un emplacement externe convenu ; ne pas prétendre avoir sauvegardé l'information.
-
-À chaque reprise ou analyse, relire la source externe pertinente et vérifier sa fraîcheur. En cas de divergence, appliquer la priorité déclarée (sans effacer ni écraser les mesures), signaler le conflit et demander clarification si nécessaire. Une source inaccessible est inconnue, pas remplacée par un souvenir du chat. Configurer les contrôles de conservation du service IA selon les besoins : ces règles définissent le comportement attendu de l'agent, pas une garantie technique que la plateforme n'enregistre aucun journal.
+Les règles complètes de provenance, priorité, conservation et validation se trouvent dans [architecture](architecture.md#source-de-vérité-externe-et-mémoire-minimale). Elles s'appliquent à toutes les décisions d'entraînement ci-dessous : relire les références externes autorisées et datées, signaler les conflits et les données manquantes, ne pas substituer un souvenir de chat à la source maître, et ne pérenniser les décisions qu'à l'extérieur de l'agent après accord et vérification.
 
 ## Choix de la méthode après l'audit initial
 

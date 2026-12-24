@@ -2,7 +2,17 @@
 
 Ce document permet à l'utilisateur et à son agent IA de comprendre ce qui évolue dans le kit. Les versions documentaires ne garantissent pas la disponibilité de connecteurs ou d'automatismes, ni l'efficacité physiologique individuelle. Les modifications portent sur les prompts et la documentation.
 
-Pour mettre à jour un coach existant : [UPDATE.md](UPDATE.md). Pour une première configuration : [BOOTSTRAP.md](BOOTSTRAP.md).
+Pour configurer : [BOOTSTRAP](prompts/BOOTSTRAP.md). Pour maintenir le coach : [HEALTHCHECK](prompts/HEALTHCHECK.md), [UPDATE](prompts/UPDATE.md) et [REALIGN](prompts/REALIGN.md).
+
+## 0.1.0-beta.2 — 24 décembre 2026
+
+- **Health Check** : diagnostic récurrent en lecture seule, comparaison de versions et contrôle de fidélité aux règles sur les décisions observables ; les écarts sont priorisés et séparés des doutes et points non vérifiables.
+- **Réalignement** : prompt ciblé pour corriger les dérives confirmées sans réinitialiser ni modifier le plan, les références ou les accès sans accord. UPDATE reste la procédure de mise à jour documentaire.
+- **Documentation** : README recentré sur le démarrage et les liens ; détails transférés vers l'architecture, le guide de démarrage, la confidentialité et les contributions. Schémas et contenu méthodologique conservés ; la règle détaillée de source de vérité n'est plus dupliquée dans la méthodologie, qui renvoie à l'architecture.
+- **Organisation** : tous les prompts canoniques dans `prompts/` ; les anciens fichiers racine BOOTSTRAP.md et UPDATE.md restent de courts liens de compatibilité pour les agents déjà configurés. Les références internes pointent vers le nouvel emplacement.
+- **Validation** : scénarios synthétiques supplémentaires pour le Health Check et le réalignement, à exécuter sur les environnements cibles.
+
+**Impact utilisateur :** utiliser [UPDATE](prompts/UPDATE.md) pour adopter les nouvelles instructions, puis lancer [HEALTHCHECK](prompts/HEALTHCHECK.md) régulièrement. Pas de changement automatique du plan ou de la configuration ; aucune migration de données nécessaire.
 
 ## 0.1.0-beta.1 — 24 décembre 2026
 
@@ -27,7 +37,7 @@ Pour mettre à jour un coach existant : [UPDATE.md](UPDATE.md). Pour une premiè
 | Routine et rappels | Options supplémentaires | Proposer si pertinent ; ne pas créer d'automatisation sans accord et capacité vérifiée |
 | Mise à jour | Procédure dédiée | Suivre UPDATE.md, préserver la configuration |
 
-Fichiers clés : [README.md](README.md), [BOOTSTRAP.md](BOOTSTRAP.md), [UPDATE.md](UPDATE.md), [guide de démarrage](docs/guide-demarrage.md), [documentation des prompts](docs/prompts.md), [bilan de phase](prompts/09-bilan-phase.md), [configuration de référence](examples/configuration-auteur.md).
+Fichiers clés : [README.md](README.md), [BOOTSTRAP.md](prompts/BOOTSTRAP.md), [UPDATE.md](prompts/UPDATE.md), [guide de démarrage](docs/guide-demarrage.md), [documentation des prompts](docs/prompts.md), [bilan de phase](prompts/09-bilan-phase.md), [configuration de référence](examples/configuration-auteur.md).
 
 ### Limites connues
 

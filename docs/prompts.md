@@ -2,11 +2,17 @@
 
 ## Démarrage automatique — recommandé
 
-Copiez le [prompt de démarrage unique](../BOOTSTRAP.md) dans votre environnement IA : simple chat ChatGPT, projet ChatGPT, agent Dot d'OpenAI / ChatGPT, OpenClaw, Hermes Agent ou autre assistant compatible. Voir les [options de démarrage](../README.md#démarrage--un-seul-prompt). L'agent lit le dépôt et récupère les instructions permanentes, les documents de référence et le prompt d'initialisation. Ensuite, il mobilise les prompts opérationnels à la demande, sans vous obliger à connaître leurs numéros. Le dépôt privé nécessite un accès GitHub autorisé ; un dépôt public n'en exige pas si l'agent sait le consulter. En cas d'impossibilité, fournissez manuellement les documents. L'amorçage ne crée pas de connecteurs ni d'accès aux données sportives.
+Copiez le [prompt de démarrage unique](../prompts/BOOTSTRAP.md) dans votre environnement IA : simple chat ChatGPT, projet ChatGPT, agent Dot d'OpenAI / ChatGPT, OpenClaw, Hermes Agent ou autre assistant compatible. Voir les [options de démarrage](guide-demarrage.md#1-créer-le-coach-et-choisir-ses-outils). L'agent lit le dépôt et récupère les instructions permanentes, les documents de référence et le prompt d'initialisation. Ensuite, il mobilise les prompts opérationnels à la demande, sans vous obliger à connaître leurs numéros. Le dépôt privé nécessite un accès GitHub autorisé ; un dépôt public n'en exige pas si l'agent sait le consulter. En cas d'impossibilité, fournissez manuellement les documents. L'amorçage ne crée pas de connecteurs ni d'accès aux données sportives.
 
-## Mise à jour d'un coach existant
+## Maintenance d'un coach existant
 
-Utilisez [UPDATE.md](../UPDATE.md), puis le [changelog](../CHANGELOG.md) pour connaître les modifications et leurs impacts. Ce prompt compare les versions et conserve le coaching déjà validé ; il ne remplace pas le démarrage initial.
+| Prompt de maintenance | Usage |
+|---|---|
+| [HEALTHCHECK](../prompts/HEALTHCHECK.md) | Contrôle de dérive périodique du comportement ; recommandation UPDATE et réalignement, sans modification automatique |
+| [UPDATE](../prompts/UPDATE.md) | Actualiser le référentiel à partir du [changelog](../CHANGELOG.md), sans réinitialiser |
+| [REALIGN](../prompts/REALIGN.md) | Corriger les écarts confirmés par rapport à la version applicable, sans modifier le plan sans accord |
+
+Voir le [guide de maintenance et Health Check](health-check.md).
 
 ## Configuration manuelle (solution de repli)
 
@@ -31,7 +37,8 @@ Le fichier 00 est l'instruction permanente. Les fichiers 01 à 09 sont des deman
 2. Demander son bilan chaque semaine (04), dire « GO » pour la séance du jour (05) ou demander une analyse après une séance (06).
 3. Signaler une difficulté ou une séance trop facile pour réévaluer les références (07) ; demander un audit avant une nouvelle capacité (08). L'agent sélectionne et lit lui-même le prompt correspondant si GitHub est accessible.
 4. À la fin de chaque phase, effectuer un bilan approfondi (09) et valider la suite. La routine proposée est un bilan le dimanche, un rappel le matin des séances approuvées et, si souhaité, une pesée hebdomadaire au jour et à l'heure choisis.
-5. Mettre à jour le profil et le registre dans leurs référentiels externes, avec les seules valeurs confirmées et après validation. Ne pas recopier une ancienne FTP dans toutes les plateformes ni transformer une estimation en mesure.
+5. Contrôler périodiquement la fidélité du coach avec HEALTHCHECK ; utiliser UPDATE ou REALIGN uniquement selon son diagnostic et votre accord.
+6. Mettre à jour le profil et le registre dans leurs référentiels externes, avec les seules valeurs confirmées et après validation. Ne pas recopier une ancienne FTP dans toutes les plateformes ni transformer une estimation en mesure.
 
 Le résultat normal est une **proposition**, pas une écriture. Si l'agent ne peut pas accéder à une source ou créer un entraînement exportable, il doit le dire et produire un format textuel exploitable. Un rappel ou une synchronisation nécessite une capacité effectivement disponible et configurée.
 

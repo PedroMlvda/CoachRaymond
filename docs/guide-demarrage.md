@@ -4,15 +4,25 @@ Vous n'avez pas besoin de connaître la physiologie, les zones d'entraînement o
 
 ## 1. Créer le coach et choisir ses outils
 
-Choisissez d'abord votre environnement IA : une simple conversation dans ChatGPT, un projet ChatGPT, un agent Dot d'OpenAI / ChatGPT, un agent OpenClaw ou Hermes Agent, ou un autre assistant capable de suivre ces instructions. Un chat, y compris ChatGPT gratuit, suffit pour débuter avec des exports manuels. La connexion automatique aux fournisseurs nécessite un outil sécurisé et compatible ; un agent configuré peut en disposer, mais ce n'est pas garanti. Voir [intégrations et prérequis](integrations.md). Raymond vérifie ces capacités avant toute promesse d'automatisation. Vous trouverez les [exemples d'environnements dans le README](../README.md#démarrage--un-seul-prompt).
+Un **environnement IA** est l'application ou la plateforme dans laquelle vous échangez avec une intelligence artificielle et lui donnez ses instructions. CoachRaymond est un rôle de coach, pas une application à installer.
 
-Copiez le [prompt unique](../BOOTSTRAP.md) dans votre conversation ou dans la configuration de votre projet ou agent dédié. Raymond lit le dépôt et vérifie ses capacités. Il vous demande vos objectifs, vos disponibilités, votre expérience et vos équipements. Il ne vous demande pas de choisir immédiatement une méthode d'entraînement.
+| Environnement possible | Comment commencer |
+|---|---|
+| Simple conversation (chat) dans ChatGPT | Ouvrez une nouvelle conversation dédiée à Raymond et collez le prompt de démarrage. |
+| Projet ChatGPT (OpenAI) | Créez un projet CoachRaymond pour regrouper instructions et conversations. |
+| Agent Dot d'OpenAI / ChatGPT | Configurez un agent personnel dédié au coaching avec le prompt de démarrage. |
+| Agent OpenClaw ou Hermes Agent | Configurez un agent dédié dans votre installation et donnez-lui les instructions de Raymond. |
+| Autre assistant IA | Utilisez un environnement capable de suivre des instructions et de consulter les documents nécessaires. |
+
+Choisissez le mode manuel (exports) ou connecté (accès sécurisés réellement disponibles). Les limites et prérequis de chaque mode sont détaillés dans [intégrations](integrations.md). Aucun environnement n'est imposé ni garanti compatible.
+
+Copiez le [prompt unique](../prompts/BOOTSTRAP.md) dans votre conversation ou dans la configuration de votre projet ou agent dédié. Raymond lit le dépôt et vérifie ses capacités. Il vous demande vos objectifs, vos disponibilités, votre expérience et vos équipements. Il ne vous demande pas de choisir immédiatement une méthode d'entraînement.
 
 La source de vérité est l'endroit extérieur au chat où vos données de référence sont conservées. Par exemple Garmin Connect pour les activités et la récupération, Strava pour les activités, Polar Flow ou Wahoo selon les données accessibles. Si deux services affichent une même sortie, Raymond sait lequel consulter en priorité. Une application qui ne contient pas le poids ou le sommeil ne peut pas faire foi pour ces données ; choisissez alors une source complémentaire. Les outils d'analyse (Intervals.icu, TrainingPeaks) et de pratique (Zwift, ROUVY, MyWhoosh, compteur Garmin ou Wahoo) ont des fonctions distinctes. Ils ne sont ni obligatoires ni automatiquement connectés.
 
 Raymond vérifie réellement les accès, explique ce qu'il peut lire ou modifier, et propose des exports si nécessaire. Il ne crée aucune connexion imaginaire. Vos données et plans restent hors de sa mémoire durable ; les documents GitHub ne contiennent pas vos données.
 
-Pour actualiser un coach déjà configuré, lancez le [prompt de mise à jour](../UPDATE.md) dans votre conversation existante. Il consulte le [changelog](../CHANGELOG.md), explique les nouveautés et préserve votre plan validé ; vous ne recommencez pas l'entretien initial.
+Pour maintenir un coach déjà configuré, consultez le [guide du Health Check](health-check.md) : il explique quand contrôler les dérives, quand lancer une mise à jour et quand réaligner le coach sans recommencer l'entretien initial.
 
 ## 2. Évaluation initiale (assessment)
 
