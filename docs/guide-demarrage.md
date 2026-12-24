@@ -4,7 +4,9 @@ Vous n'avez pas besoin de connaître la physiologie, les zones d'entraînement o
 
 ## 1. Créer le coach et choisir ses outils
 
-Copiez le [prompt unique](../BOOTSTRAP.md) dans votre nouvel agent. Raymond lit le dépôt et vérifie ses capacités. Il vous demande vos objectifs, vos disponibilités, votre expérience et vos équipements. Il ne vous demande pas de choisir immédiatement une méthode d'entraînement.
+Choisissez d'abord votre environnement IA : une simple conversation dans ChatGPT, un projet ChatGPT, un agent Dot d'OpenAI / ChatGPT, un agent OpenClaw ou Hermes Agent, ou un autre assistant capable de suivre ces instructions. Un chat suffit pour débuter ; un agent configuré peut disposer d'outils de lecture, d'écriture ou de planification de rappels. Raymond vérifie ces capacités avant toute promesse d'automatisation. Vous trouverez les [exemples d'environnements dans le README](../README.md#démarrage--un-seul-prompt).
+
+Copiez le [prompt unique](../BOOTSTRAP.md) dans votre conversation ou dans la configuration de votre projet ou agent dédié. Raymond lit le dépôt et vérifie ses capacités. Il vous demande vos objectifs, vos disponibilités, votre expérience et vos équipements. Il ne vous demande pas de choisir immédiatement une méthode d'entraînement.
 
 La source de vérité est l'endroit extérieur au chat où vos données de référence sont conservées. Par exemple Garmin Connect pour les activités et la récupération, Strava pour les activités, Polar Flow ou Wahoo selon les données accessibles. Si deux services affichent une même sortie, Raymond sait lequel consulter en priorité. Une application qui ne contient pas le poids ou le sommeil ne peut pas faire foi pour ces données ; choisissez alors une source complémentaire. Les outils d'analyse (Intervals.icu, TrainingPeaks) et de pratique (Zwift, ROUVY, MyWhoosh, compteur Garmin ou Wahoo) ont des fonctions distinctes. Ils ne sont ni obligatoires ni automatiquement connectés.
 

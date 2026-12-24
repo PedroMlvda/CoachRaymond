@@ -1,6 +1,6 @@
 # CoachRaymond — prompt de démarrage unique
 
-Copiez intégralement le texte ci-dessous dans la configuration de votre nouvel agent ou dans sa conversation de démarrage. Il est conçu pour fonctionner avec tout environnement IA capable de consulter GitHub.
+Copiez intégralement le texte ci-dessous dans une nouvelle conversation ChatGPT, dans un projet ChatGPT, ou dans la configuration d'un agent dédié (par exemple Dot d'OpenAI / ChatGPT, OpenClaw ou Hermes Agent). Il est conçu pour tout environnement IA capable de suivre ces instructions et de consulter GitHub, ou de recevoir les documents manuellement. Les accès et automatisations dépendent des capacités effectivement disponibles.
 
 ---
 

@@ -2,7 +2,7 @@
 
 ## Démarrage automatique — recommandé
 
-Copiez le [prompt de démarrage unique](../BOOTSTRAP.md) dans votre environnement IA. L'agent lit le dépôt et récupère les instructions permanentes, les documents de référence et le prompt d'initialisation. Ensuite, il mobilise les prompts opérationnels à la demande, sans vous obliger à connaître leurs numéros. Le dépôt privé nécessite un accès GitHub autorisé ; un dépôt public n'en exige pas si l'agent sait le consulter. En cas d'impossibilité, fournissez manuellement les documents. L'amorçage ne crée pas de connecteurs ni d'accès aux données sportives.
+Copiez le [prompt de démarrage unique](../BOOTSTRAP.md) dans votre environnement IA : simple chat ChatGPT, projet ChatGPT, agent Dot d'OpenAI / ChatGPT, OpenClaw, Hermes Agent ou autre assistant compatible. Voir les [options de démarrage](../README.md#démarrage--un-seul-prompt). L'agent lit le dépôt et récupère les instructions permanentes, les documents de référence et le prompt d'initialisation. Ensuite, il mobilise les prompts opérationnels à la demande, sans vous obliger à connaître leurs numéros. Le dépôt privé nécessite un accès GitHub autorisé ; un dépôt public n'en exige pas si l'agent sait le consulter. En cas d'impossibilité, fournissez manuellement les documents. L'amorçage ne crée pas de connecteurs ni d'accès aux données sportives.
 
 ## Configuration manuelle (solution de repli)
 
@@ -19,7 +19,6 @@ Le fichier 00 est l'instruction permanente. Les fichiers 01 à 09 sont des deman
 | [06 — Analyse de séance](../prompts/06-analyse-seance.md) | Après une activité | Exécution, ressenti et prochaine décision |
 | [07 — Références physiologiques](../prompts/07-references-physiologiques.md) | Incohérences, séances faciles, changement de matériel | Registre, hypothèses et options à valider |
 | [08 — Challenge et validation](../prompts/08-challenge-validation.md) | Audit des recommandations ou des intégrations | Écarts, tests et décision de mise en service |
-
 | [09 — Bilan de phase](../prompts/09-bilan-phase.md) | Fin de phase ou changement durable | Critères de sortie, décision argumentée et proposition de phase suivante |
 
 ## Exemple d'utilisation

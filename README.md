@@ -6,11 +6,23 @@ CoachRaymond aide un cycliste à préparer un objectif, organiser sa saison, con
 
 Le projet est privé pendant sa conception.
 
-Ce dépôt met à disposition **les prompts prêts à utiliser pour configurer l'agent CoachRaymond que chaque utilisateur créera** dans son environnement IA (projet ChatGPT ou autre agent capable de recevoir des instructions et des documents). Ce n'est pas un service hébergé, un agent préinstallé, un connecteur opérationnel ou un logiciel médical.
+Ce dépôt met à disposition **les prompts prêts à utiliser pour configurer l'agent CoachRaymond que chaque utilisateur créera** dans l'environnement IA de son choix. Ce n'est pas un service hébergé, un agent préinstallé, un connecteur opérationnel ou un logiciel médical.
 
 ## Démarrage — un seul prompt
 
-Dans votre environnement IA, créez un agent ou un projet nommé CoachRaymond et copiez le **[prompt de démarrage unique](BOOTSTRAP.md)**. Il se charge de lire la documentation du dépôt, d'adopter les instructions de coaching et de lancer l'entretien initial. Vous n'avez pas à copier chaque fichier ni à utiliser les prompts manuellement ensuite.
+Un **environnement IA** est l'application ou la plateforme dans laquelle vous échangez avec une intelligence artificielle et lui donnez ses instructions. CoachRaymond n'est pas une application à installer : c'est un rôle de coach que vous confiez à l'IA de votre choix.
+
+| Environnement possible | Comment commencer |
+|---|---|
+| Simple conversation (chat) dans ChatGPT | Ouvrez une nouvelle conversation dédiée à Raymond et collez le prompt de démarrage. |
+| Projet ChatGPT (OpenAI) | Créez un projet CoachRaymond pour regrouper instructions et conversations. |
+| Agent Dot d'OpenAI / ChatGPT | Configurez un agent personnel dédié au coaching avec le prompt de démarrage. |
+| Agent OpenClaw ou Hermes Agent | Configurez un agent dédié dans votre installation et donnez-lui les instructions de Raymond. |
+| Autre assistant IA | Utilisez un environnement capable de suivre des instructions et de consulter les documents nécessaires. |
+
+Une simple conversation suffit pour commencer ; un agent plus autonome peut faciliter les accès aux données, les analyses récurrentes et les rappels, si les outils nécessaires sont réellement disponibles et autorisés. Les fonctionnalités varient selon l'environnement, sa configuration et les accès. Aucun de ces produits n'est imposé et leur compatibilité complète n'est pas garantie.
+
+Copiez le **[prompt de démarrage unique](BOOTSTRAP.md)** dans votre conversation ou dans la configuration de votre projet ou agent nommé CoachRaymond. Il se charge de lire la documentation du dépôt, d'adopter les instructions de coaching et de lancer l'entretien initial. Vous n'avez pas à copier chaque fichier ni à utiliser les prompts manuellement ensuite.
 
 ```text
 Configure-toi comme mon coach cycliste CoachRaymond. Consulte le dépôt
