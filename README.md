@@ -2,7 +2,7 @@
 
 **Un kit de prompts pour créer son propre coach cycliste IA, adaptatif et fondé sur les sciences de l’entraînement.**
 
-CoachRaymond aide un cycliste à préparer un objectif, organiser sa saison, concevoir des séances indoor et outdoor et adapter son plan à sa vie réelle. Son rôle est de transformer des données autorisées, des objectifs et du ressenti en décisions expliquées, plutôt que de suivre rigidement un calendrier.
+CoachRaymond aide un cycliste à préparer un objectif, organiser sa saison, concevoir des séances indoor et outdoor et adapter son plan à sa vie réelle. Son rôle est de transformer les données sportives de l'athlète, ses objectifs et son ressenti en recommandations personnalisées et argumentées, plutôt que de suivre rigidement un calendrier.
 
 Le projet est privé pendant sa conception.
 
@@ -57,6 +57,41 @@ Ces noms illustrent l'ouverture de l'architecture ; ils **ne garantissent pas** 
 ## Configuration de référence de l'auteur
 
 L'auteur du projet retient comme architecture de référence Garmin Connect pour la collecte, Intervals.icu pour l'analyse et la planification, et Zwift pour l'exécution indoor. Wahoo et TrainerRoad illustrent respectivement le matériel connecté et une plateforme complémentaire. Le schéma reste indépendant des appareils, comptes et réglages privés.
+
+```mermaid
+flowchart LR
+    subgraph INPUT["Données et contexte"]
+        direction TB
+        ATH["Athlète<br/>Objectifs · disponibilités · ressenti"]
+        GAR["Garmin Connect<br/>Activités · sommeil · HRV · FC"]
+        INT["Intervals.icu<br/>Historique · courbes de puissance · charge"]
+        METH["Base méthodologique<br/>Principes scientifiques · règles"]
+    end
+
+    CR["CoachRaymond<br/>Analyse et décision<br/>Planification adaptative"]
+
+    subgraph OUTPUT["Plan et exécution"]
+        direction TB
+        VALID["Validation de l'athlète"]
+        CAL["Intervals.icu<br/>Calendrier et séances structurées"]
+        ZW["Zwift<br/>Entraînement indoor"]
+        OUT["Compteur Garmin<br/>Entraînement outdoor"]
+    end
+
+    ATH -->|"Objectifs et retours"| CR
+    GAR -->|"Données sportives"| CR
+    INT -->|"Indicateurs et historique"| CR
+    METH -->|"Méthodes de coaching"| CR
+    CR -->|"Plan et séances proposés"| VALID
+    VALID -->|"Plan approuvé"| CAL
+    CAL -->|"Si synchronisation ou export disponible"| ZW
+    CAL -->|"Si synchronisation ou export disponible"| OUT
+
+    classDef coach fill:#0D5E9B,stroke:#094875,color:#fff,stroke-width:3px
+    class CR coach
+```
+
+CoachRaymond est au centre du système : il analyse les activités et l'historique, tient compte des objectifs et du ressenti, puis propose un plan. Après validation, les séances sont destinées au calendrier et aux équipements d'entraînement. Les activités réalisées alimentent à nouveau Garmin Connect et Intervals.icu selon les synchronisations disponibles, fermant la boucle de suivi.
 
 Cette configuration est un **exemple**, pas une dépendance. Voir [l'architecture de référence](examples/configuration-auteur.md). Aucun historique personnel ni résultat de test médical de l'auteur n'est publié dans ce kit.
 
