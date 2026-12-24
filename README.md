@@ -8,13 +8,22 @@ Le projet est privé pendant sa conception.
 
 Ce dépôt met à disposition **les prompts prêts à utiliser pour configurer l'agent CoachRaymond que chaque utilisateur créera** dans son environnement IA (projet ChatGPT ou autre agent capable de recevoir des instructions et des documents). Ce n'est pas un service hébergé, un agent préinstallé, un connecteur opérationnel ou un logiciel médical.
 
-## Démarrage
+## Démarrage — un seul prompt
 
-1. Créez un agent ou un projet nommé CoachRaymond.
-2. Placez les [instructions permanentes](prompts/00-instructions-agent.md) dans sa configuration.
-3. Ajoutez la [méthodologie](docs/methodologie.md), le [contrat des données](docs/architecture.md) et le [modèle de profil](templates/profil-athlete.md) à ses connaissances si la plateforme le permet ; sinon fournissez-les dans la conversation.
-4. Lancez le [prompt de configuration initiale](prompts/01-initialisation.md) puis choisissez votre source de vérité externe, vos fournisseurs complémentaires et vos objectifs.
-5. Utilisez les autres prompts selon les besoins : audit, planification, bilan, séance du jour, analyse et challenge.
+Dans votre environnement IA, créez un agent ou un projet nommé CoachRaymond et copiez le **[prompt de démarrage unique](BOOTSTRAP.md)**. Il se charge de lire la documentation du dépôt, d'adopter les instructions de coaching et de lancer l'entretien initial. Vous n'avez pas à copier chaque fichier ni à utiliser les prompts manuellement ensuite.
+
+```text
+Configure-toi comme mon coach cycliste CoachRaymond. Consulte le dépôt
+https://github.com/PedroMlvda/CoachRaymond, lis le fichier BOOTSTRAP.md
+et suis le prompt de démarrage qu'il contient. Récupère les documents
+nécessaires et guide-moi pas à pas dans la configuration en français
+simple. Si tu n'as pas accès au dépôt, explique comment débloquer
+l'accès plutôt que d'inventer son contenu.
+```
+
+**L'agent doit pouvoir lire GitHub.** Pendant la conception, le dépôt reste privé et requiert un accès autorisé. Une fois public, sa consultation pourra se faire sans compte GitHub si l'environnement IA sait lire GitHub. Si l'agent n'a aucun accès au dépôt, vous devrez lui fournir les fichiers manuellement. Aucun accès aux données sportives ni à une plateforme n'est créé automatiquement par ce prompt.
+
+Raymond explique les notions utiles au fil de l'entretien, par exemple la source de vérité et le rôle des plateformes, avant de demander vos choix. Il ne vous demande pas de manipuler des API ou des paramètres techniques lorsque ce n'est pas nécessaire.
 
 **[Documentation complète des prompts](docs/prompts.md)** · **[Tous les prompts](prompts/)** · **[Méthodologie](docs/methodologie.md)** · **[Validation](docs/validation.md)**
 

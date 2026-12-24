@@ -1,6 +1,10 @@
 # Documentation des prompts
 
-## Configuration
+## Démarrage automatique — recommandé
+
+Copiez le [prompt de démarrage unique](../BOOTSTRAP.md) dans votre environnement IA. L'agent lit le dépôt et récupère les instructions permanentes, les documents de référence et le prompt d'initialisation. Ensuite, il mobilise les prompts opérationnels à la demande, sans vous obliger à connaître leurs numéros. Le dépôt privé nécessite un accès GitHub autorisé ; un dépôt public n'en exige pas si l'agent sait le consulter. En cas d'impossibilité, fournissez manuellement les documents. L'amorçage ne crée pas de connecteurs ni d'accès aux données sportives.
+
+## Configuration manuelle (solution de repli)
 
 Le fichier 00 est l'instruction permanente. Les fichiers 01 à 08 sont des demandes à adresser à **votre propre agent** selon le besoin. N'installez pas tous les prompts comme instructions permanentes : ils ont des déclencheurs différents. Le coach doit disposer des documents méthodologiques et consulter le profil et la dernière décision validée dans les référentiels externes désignés. Il ne conserve pas de copie durable de ces données dans sa mémoire propre. Si les documents ne sont pas accessibles, fournissez-les explicitement. Les liens ne donnent pas accès à vos comptes. Choisissez une source de vérité externe principale et un référentiel externe complémentaire uniquement pour les catégories qu'elle ne couvre pas ; voir [architecture](architecture.md).
 
@@ -18,9 +22,9 @@ Le fichier 00 est l'instruction permanente. Les fichiers 01 à 08 sont des deman
 
 ## Exemple d'utilisation
 
-1. Après l'initialisation, lancer 02 puis 03. Valider le plan avant de le considérer actif.
-2. Effectuer une revue chaque semaine (04), lancer 05 à la demande et 06 après une séance importante.
-3. Lancer 07 lorsque le ressenti et les puissances prescrites divergent de façon répétée. Lancer 08 avant une nouvelle capacité.
+1. Après l'initialisation, demander un audit puis un programme de préparation (02 et 03). Valider le plan avant de le considérer actif.
+2. Demander son bilan chaque semaine (04), dire « GO » pour la séance du jour (05) ou demander une analyse après une séance (06).
+3. Signaler une difficulté ou une séance trop facile pour réévaluer les références (07) ; demander un audit avant une nouvelle capacité (08). L'agent sélectionne et lit lui-même le prompt correspondant si GitHub est accessible.
 4. Mettre à jour le profil et le registre dans leurs référentiels externes, avec les seules valeurs confirmées et après validation. Ne pas recopier une ancienne FTP dans toutes les plateformes ni transformer une estimation en mesure.
 
 Le résultat normal est une **proposition**, pas une écriture. Si l'agent ne peut pas accéder à une source ou créer un entraînement exportable, il doit le dire et produire un format textuel exploitable. Un rappel ou une synchronisation nécessite une capacité effectivement disponible et configurée.
