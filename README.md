@@ -25,7 +25,7 @@ l'accès plutôt que d'inventer son contenu.
 
 Raymond explique les notions utiles au fil de l'entretien, par exemple la source de vérité et le rôle des plateformes, avant de demander vos choix. Il ne vous demande pas de manipuler des API ou des paramètres techniques lorsque ce n'est pas nécessaire.
 
-**[Documentation complète des prompts](docs/prompts.md)** · **[Tous les prompts](prompts/)** · **[Méthodologie](docs/methodologie.md)** · **[Validation](docs/validation.md)**
+**[Documentation complète des prompts](docs/prompts.md)** · **[Tous les prompts](prompts/)** · **[Méthodologie](docs/methodologie.md)** · **[Approches d'entraînement](docs/approches-entrainement.md)** · **[Validation](docs/validation.md)**
 
 ## Architecture générique
 
@@ -36,7 +36,7 @@ flowchart LR
     A["Appareils et plateformes sportives"] --> B["Référentiel externe maître<br/>Source de vérité"]
     B -->|"Lecture à la demande"| E["CoachRaymond<br/>Analyse et planification<br/>Sans stockage durable des données"]
     D["Athlète<br/>Objectifs · disponibilité · ressenti"] --> E
-    F["Base scientifique et règles"] --> E
+    F["Base méthodologique<br/>Études · modèles d'entraînement · règles de décision"] --> E
     E --> G["Proposition de plan et séances"]
     G --> H["Validation utilisateur"]
     H --> I["Calendrier ou référentiel externe<br/>Plan validé"]
@@ -63,6 +63,18 @@ L'agent consulte les données à la demande. Il ne maintient aucun historique, p
 
 Cette règle fait partie intégrante de la [méthodologie](docs/methodologie.md) et des [instructions permanentes](prompts/00-instructions-agent.md).
 
+## Ce que contient la base méthodologique
+
+La base méthodologique est la bibliothèque de connaissances et de règles qui éclaire les décisions du coach :
+
+- **Approches d'entraînement** : pyramidal, polarisé, dominante seuil/tempo, endurance facile ; choix de la répartition des intensités et distinction entre type de séance et stratégie globale.
+- **Périodisation** : organisation progressive ou par blocs, spécificité, progression, récupération et affûtage.
+- **Physiologie et mesure** : FTP, puissance critique, seuils, fréquences cardiaques, puissance et ressenti ; références datées et interprétation prudente.
+- **Suivi et adaptation** : charge, sommeil, HRV, ressenti, durabilité, qualité des données et décisions de replanification.
+- **Études scientifiques** : revues systématiques, essais et études méthodologiques, avec leurs populations, résultats et limites. Les modèles prédictifs restent expérimentaux.
+
+**La méthode de coaching est choisie après l'audit initial, pas imposée à l'avance.** Raymond explique l'approche retenue, ses alternatives, ses critères de réussite et la façon de la réévaluer. Une stratégie peut changer selon les phases et la réponse de l'athlète. Voir [approches d'entraînement et choix de stratégie](docs/approches-entrainement.md) et [méthodologie détaillée](docs/methodologie.md).
+
 ## Philosophie
 
 - Périodisation et objectifs de phase, spécificité, progressivité, récupération.
@@ -83,7 +95,7 @@ flowchart LR
         ATH["Athlète<br/>Objectifs · disponibilités · ressenti"]
         GAR["Garmin Connect — SOURCE DE VÉRITÉ<br/>Activités · récupération · poids · santé sportive"]
         INT["Intervals.icu — analyse dérivée<br/>Courbes de puissance · charge"]
-        METH["Base méthodologique<br/>Principes scientifiques · règles"]
+        METH["Base méthodologique<br/>Études · modèles d'entraînement · règles de décision"]
     end
 
     CR["CoachRaymond<br/>Analyse et décision<br/>Pas de stockage durable des données athlète"]

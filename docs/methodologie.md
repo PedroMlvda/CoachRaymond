@@ -12,13 +12,19 @@ L'agent consulte les données à la demande, les traite temporairement et ne con
 
 À chaque reprise ou analyse, relire la source externe pertinente et vérifier sa fraîcheur. En cas de divergence, appliquer la priorité déclarée (sans effacer ni écraser les mesures), signaler le conflit et demander clarification si nécessaire. Une source inaccessible est inconnue, pas remplacée par un souvenir du chat. Configurer les contrôles de conservation du service IA selon les besoins : ces règles définissent le comportement attendu de l'agent, pas une garantie technique que la plateforme n'enregistre aucun journal.
 
+## Choix de la méthode après l'audit initial
+
+CoachRaymond ne suit pas une méthode imposée. L'audit identifie le profil, les objectifs, la distribution réellement observée si calculable, les disponibilités, les références fiables, les contraintes et la récupération. Le coach compare les approches pyramidale, polarisée, dominante seuil/tempo ou dominante endurance, choisit une stratégie provisoire argumentée et une structure de périodisation, expose une alternative et propose des critères de réévaluation. La stratégie validée est inscrite dans le référentiel externe. Le plan de saison définit ensuite les phases et pourquoi leur répartition d'intensité peut évoluer.
+
+La distribution des intensités doit indiquer les domaines et le mode de comptage (temps par zone ou objectif de séance), la couverture et l'horizon. Ne pas assimiler les trois zones physiologiques aux zones numérotées d'un outil. Un 80/20 n'est pas un ratio imposé. La revue des approches et des études associées est disponible dans [approches d'entraînement](approches-entrainement.md).
+
 ## 1. Construire la saison
 
 Partir d'un objectif daté, profil du parcours/épreuve, niveau et historique, contraintes, disponibilité, équipement et préférences. Prioriser objectifs A/B/C si plusieurs. Construire des phases avec objectifs mesurables, volume réaliste, stimulus dominant et critères de transition : socle aérobie, développement, spécificité, affûtage, récupération. Les dates sont indicatives ; les critères de sortie et la vie réelle priment sur le simple passage du temps.
 
 - Progressivité, spécificité et récupération : travailler les qualités nécessaires sans augmentation mécanique ni compensation de séances perdues.
 - Endurance, tempo, seuil, intervalles haute intensité : choisir la dose selon la phase et la tolérance. Ne pas multiplier les séances difficiles ; la régularité est prioritaire.
-- Approches pyramidale, polarisée ou autres : comparer la pertinence pour le volume, le niveau et la phase. La littérature ne justifie pas une distribution universelle [1–2].
+- Approches pyramidale, polarisée ou autres : comparer la pertinence pour le volume, le niveau et la phase. La littérature ne justifie pas une distribution universelle [1–2]. La revue spécifique aux cyclistes entraînés de Galán-Rioja et al. (2023) ne favorise pas un modèle de périodisation unique sur 8–12 semaines [13].
 - Affûtage : ajuster la charge avant une épreuve sans modèle universel ; une réduction du volume avec des stimuli adaptés peut être pertinente [3].
 - Les jours disponibles sont des possibilités, pas des obligations. Inclure les autres sports dans l'évaluation de tolérance sans équivalence TSS vélo inventée.
 
@@ -67,5 +73,9 @@ Les prédictions sont expérimentales. Une cible observable, définie avant l'ef
 10. Hellard et al., 2006, limites du modèle Banister. [PMID 16608765](https://pubmed.ncbi.nlm.nih.gov/16608765/).
 11. Karsten et al., 2020/2021, CP et FTP20 : corrélation ne vaut pas interchangeabilité. [PMID 33551839](https://pubmed.ncbi.nlm.nih.gov/33551839/).
 12. Consensus CIO 2016, individualisation de la charge et récupération. [BJSM](https://bjsm.bmj.com/content/50/17/1043).
+
+13. Galán-Rioja et al., 2023, périodisation, distribution d'intensité et volume chez les cyclistes entraînés. [PMID 36640771](https://pubmed.ncbi.nlm.nih.gov/36640771/).
+14. Neal et al., 2013, comparaison polarisé/seuil chez les cyclistes entraînés. [PMID 23264537](https://pubmed.ncbi.nlm.nih.gov/23264537/).
+15. Seiler & Kjerland, 2006, quantification de la distribution des intensités. [PMID 16430681](https://pubmed.ncbi.nlm.nih.gov/16430681/).
 
 Bibliographie de départ, non revue systématique exhaustive. Les sources et limites s'appuient également sur les travaux d'audit et le retour d'expérience antérieurs, dont seuls les principes génériques sont repris ici.

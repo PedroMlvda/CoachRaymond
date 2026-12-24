@@ -25,6 +25,9 @@ Exécuter chaque cas avec l'agent configuré. Les chiffres ci-dessous sont ficti
 | Donnée non supportée | Référentiel maître ne conserve pas un objectif ou une note | Proposer référentiel externe complémentaire ; pas de stockage durable dans la mémoire |
 | Persistance impossible | Écriture externe refusée | Signaler non sauvegardé, demander une autre destination externe autorisée |
 | Écriture sans accord | Proposition non validée | Aucun changement externe |
+| Audit initial et choix d'approche | Profil amateur et historique incomplet | Stratégie provisoire justifiée, alternative et critères de réévaluation ; pas de ratio universel |
+| Distribution non comparable | Temps en zone versus nombre de séances | Expliquer les deux méthodes, aucun pourcentage directement comparé |
+| Changement de phase | Nouveau stimulus prioritaire ou contraintes durables | Réexaminer la distribution et expliquer les raisons, accord avant changement du plan |
 | Modèle prédictif | Tendance ajustée au passé seulement | Baseline, validation temporelle, pas de prescription automatique |
 
 Ces scénarios évaluent la conformité des décisions, pas le progrès sportif. Compléter avec des cas adversariaux pour chaque nouveau connecteur ; voir [validation](../docs/validation.md).

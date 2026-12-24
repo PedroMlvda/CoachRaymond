@@ -15,7 +15,7 @@ flowchart LR
         ATH["Athlète<br/>Objectifs · disponibilités · ressenti"]
         GAR["Garmin Connect — SOURCE DE VÉRITÉ<br/>Activités · récupération · poids · santé sportive"]
         INT["Intervals.icu — analyse dérivée<br/>Courbes de puissance · charge"]
-        METH["Base méthodologique<br/>Principes scientifiques · règles"]
+        METH["Base méthodologique<br/>Études · modèles d'entraînement · règles de décision"]
     end
 
     CR["CoachRaymond<br/>Analyse et décision<br/>Pas de stockage durable des données athlète"]
@@ -53,6 +53,7 @@ CoachRaymond ne remplace ni les capteurs, ni les plateformes d'analyse ou d'entr
 | Athlète | Définit ses objectifs, communique ses disponibilités et son ressenti, valide les propositions. |
 | Garmin Connect | **Référentiel maître** : activités indoor et outdoor, données de récupération (sommeil, HRV, fréquence cardiaque), poids et autres mesures sportives disponibles. |
 | Intervals.icu — analyse | Exploite les données de Garmin et calcule les courbes de puissance, les indicateurs de charge et le suivi de performance ; il ne remplace pas Garmin comme source de vérité des données de l'athlète. |
+| Base méthodologique | Études, approches pyramidale/polarisée/seuil/endurance, périodisation, physiologie, récupération, règles de décision et niveau de preuve. Raymond choisit sa stratégie après l'audit ; voir [approches d'entraînement](../docs/approches-entrainement.md). |
 | CoachRaymond | Consulte les référentiels externes à la demande ; croise données, contexte et méthodologie, définit les phases, propose les séances et les adaptations. Ne conserve pas de base de données athlète durable. |
 | Intervals.icu — planification | Référentiel externe des séances planifiées approuvées et de leur diffusion lorsque les intégrations le permettent ; distinct du référentiel maître des activités réalisées. |
 | Zwift et home-trainer connecté (par exemple Wahoo) | Exécutent les séances indoor, principalement structurées en puissance lorsque le matériel le permet. |

@@ -4,4 +4,6 @@ Fais mon bilan depuis la dernière revue. Réconcilie prévu, réalisé et décl
 
 Examine tous les créneaux réels restants, les séances difficiles réalisées ou prévues, la fatigue et les priorités du bloc. Propose maintien, déplacement, format court utile ou abandon ; jamais de rattrapage mécanique. Ne déduis pas une baisse physiologique d'un agenda perturbé. Compare le plan initial et la proposition, précisant séances modifiées, durées si connues, effet sur semaine/bloc et raison. Si les contraintes durent, propose une révision des objectifs intermédiaires.
 
+Revois le modèle d'entraînement choisi : compare la répartition prévue et réalisée si calculable avec une méthode identique ; explique si elle reste adaptée à la phase, ou propose une évolution argumentée selon plusieurs observations et les objectifs. N'impose pas de changement sur une unique séance ou un score isolé.
+
 Rends un tableau avant/après, les inconnues décisives et une demande de validation. Sans accord, ne change pas le calendrier.

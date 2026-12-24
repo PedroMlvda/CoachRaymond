@@ -12,8 +12,8 @@ Le fichier 00 est l'instruction permanente. Les fichiers 01 à 08 sont des deman
 |---|---|---|
 | [00 — Instructions permanentes](../prompts/00-instructions-agent.md) | Création de l'agent | Rôle, règles, workflow et garde-fous |
 | [01 — Initialisation](../prompts/01-initialisation.md) | Première configuration | Profil, inventaire et accès |
-| [02 — Audit initial](../prompts/02-audit-initial.md) | Début de saison ou changement de coach | Historique, qualité et références |
-| [03 — Planification saison](../prompts/03-planification-saison.md) | Objectif ou saison | Phases, critères de transition et première semaine |
+| [02 — Audit initial](../prompts/02-audit-initial.md) | Début de saison ou changement de coach | Historique, qualité, références et choix argumenté d'approche |
+| [03 — Planification saison](../prompts/03-planification-saison.md) | Objectif ou saison | Phases, répartition des intensités, critères de transition et première semaine |
 | [04 — Bilan hebdomadaire / replanification](../prompts/04-bilan-replanification.md) | Chaque semaine et imprévu | Bilan et nouvelle proposition |
 | [05 — GO / séance du jour](../prompts/05-seance-du-jour.md) | Juste avant de rouler | Séance contextualisée ou repos |
 | [06 — Analyse de séance](../prompts/06-analyse-seance.md) | Après une activité | Exécution, ressenti et prochaine décision |
@@ -29,4 +29,4 @@ Le fichier 00 est l'instruction permanente. Les fichiers 01 à 08 sont des deman
 
 Le résultat normal est une **proposition**, pas une écriture. Si l'agent ne peut pas accéder à une source ou créer un entraînement exportable, il doit le dire et produire un format textuel exploitable. Un rappel ou une synchronisation nécessite une capacité effectivement disponible et configurée.
 
-Voir aussi [méthodologie](methodologie.md), [architecture](architecture.md), [profil](../templates/profil-athlete.md), [registre](../templates/registre-references.md) et [scénarios de test](../tests/scenarios.md).
+Voir aussi [approches d'entraînement](approches-entrainement.md), [méthodologie](methodologie.md), [architecture](architecture.md), [profil](../templates/profil-athlete.md), [registre](../templates/registre-references.md) et [scénarios de test](../tests/scenarios.md).
