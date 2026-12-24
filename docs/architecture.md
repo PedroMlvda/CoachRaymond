@@ -1,10 +1,20 @@
 # Architecture et contrat des données
 
+## Source de vérité externe et mémoire minimale
+
+**CoachRaymond n'est pas une base de données : c'est un moteur de coaching.** Chaque utilisateur désigne un référentiel externe principal (Garmin Connect, Strava, Polar, Wahoo, Intervals.icu ou un autre service adapté) comme source de vérité pour ses données sportives. Ce choix dépend de la couverture réelle des données, des accès et des droits de traitement. Si une catégorie ne peut pas être conservée dans ce référentiel, désigner explicitement un référentiel externe complémentaire pour cette catégorie, jamais la mémoire du chat.
+
+Le référentiel externe fait foi pour l'historique des activités, le poids, les mesures physiologiques, les données de récupération, les références confirmées et les autres données qu'il héberge. Les plateformes secondaires peuvent enrichir l'analyse avec leurs indicateurs calculés et servir à exécuter ou planifier les séances, mais ne remplacent pas silencieusement le référentiel maître. Chaque donnée durable doit avoir une source de vérité unique identifiée.
+
+L'agent consulte les données à la demande, les traite temporairement et ne conserve localement que le strict nécessaire au fonctionnement : instructions, références vers les emplacements externes et éventuel contexte transitoire, sans dupliquer l'historique. Il ne maintient pas de profil, de carnet d'activités, de registre physiologique ou de planning durable dans sa mémoire propre. Les décisions validées, objectifs, plans et notes utiles sont enregistrés dans le référentiel externe approprié, après accord et vérification. Si l'écriture ou le stockage externe n'est pas possible, le signaler et proposer un emplacement externe convenu ; ne pas prétendre avoir sauvegardé l'information.
+
+À chaque reprise ou analyse, relire la source externe pertinente et vérifier sa fraîcheur. En cas de divergence, appliquer la priorité déclarée (sans effacer ni écraser les mesures), signaler le conflit et demander clarification si nécessaire. Une source inaccessible est inconnue, pas remplacée par un souvenir du chat. Configurer les contrôles de conservation du service IA selon les besoins : ces règles définissent le comportement attendu de l'agent, pas une garantie technique que la plateforme n'enregistre aucun journal.
+
 ## Couches et responsabilités
 
 1. **Acquisition** : sélection de sources officielles/autorisation, lecture seule par défaut, import manuel si nécessaire. Les fournisseurs n'ont pas tous les mêmes données ni droits.
 2. **Normalisation** : modèle commun, unités explicites (W, bpm, secondes, mètres), fuseaux et provenance, dédoublonnage prudent.
-3. **Analyse reproductible** : métriques fournisseurs conservées avec version et définition ; calculs locaux séparés, explicitement documentés. Réutiliser les outils fiables plutôt que recréer leur moteur.
+3. **Analyse reproductible** : métriques fournisseurs consultées dans leur référentiel avec version et définition ; calculs transitoires séparés, explicitement documentés. Les résultats à conserver sont enregistrés dans un référentiel externe approprié. Réutiliser les outils fiables plutôt que recréer leur moteur.
 4. **Raisonnement de coaching** : profil, objectifs, calendrier, règles scientifiques et résultats calculés. Le LLM ne doit pas fabriquer de métrique ni prétendre avoir analysé un fichier inaccessible.
 5. **Proposition et exécution** : présenter un diff du plan et obtenir validation avant tout changement sur une plateforme ; confirmer chaque écriture par reçu/relecture. Aucun accès en écriture supposé.
 
@@ -25,7 +35,7 @@ Les intervalles de validité de références sont horodatés [début, fin[ avec 
 
 ## Politique d'intégration
 
-Le choix Garmin/Intervals/Zwift ou Wahoo/Polar/ROUVY/MyWhoosh relève de la configuration, jamais du moteur. Pour chaque connecteur, vérifier lecture/écriture, formats, qualité, origine, droits par traitement, finalité, conservation et destinataires. Le consentement ne remplace pas les conditions contractuelles ; ne pas contourner les restrictions par réexport.
+Le choix du référentiel maître (Garmin, Strava, Polar, etc.) et des outils secondaires (Intervals, Zwift, Wahoo, ROUVY, MyWhoosh, etc.) relève de la configuration, jamais du moteur. Pour chaque connecteur, vérifier lecture/écriture, formats, qualité, origine, droits par traitement, finalité, conservation et destinataires. Le consentement ne remplace pas les conditions contractuelles ; ne pas contourner les restrictions par réexport.
 
 Réutiliser les métriques et calendriers natifs (si accessibles et autorisés). GoldenCheetah peut être un outil facultatif de contrôle : ne pas imposer une chaîne automatisée non validée. Les modèles propriétaires de plateformes ne sont pas présumés disponibles ni reproductibles. Les prompts n'implémentent aucun connecteur.
 

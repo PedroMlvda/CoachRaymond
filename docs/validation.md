@@ -12,7 +12,7 @@ Les travaux antérieurs ont démontré sur données synthétiques un prototype d
 
 ## Avant toute activation
 
-Valider le profil, la référence applicable, les permissions et la complétude, le format, la méthode de calcul et les paramètres. Tester les [cas synthétiques](../tests/scenarios.md), puis un lot réel minimal seulement si les droits sont établis. Comparer à une lecture humaine/des métriques de référence, inspecter les abstentions. Faire une observation silencieuse sans écriture ; décider avant activation à partir d'une grille d'acceptation. Versionner code/règles et proposer un diff ciblé ; sauvegarder uniquement les cibles modifiées et vérifier les empreintes. Arrêter et restaurer le lot en cas d'échec. Ne pas réécrire les historiques.
+Valider le référentiel maître externe, les appuis externes complémentaires, le profil, la référence applicable, les permissions et la complétude, le format, la méthode de calcul et les paramètres. Vérifier qu'une nouvelle session reconstitue son contexte depuis les référentiels externes et que les données durables ne dépendent pas de la mémoire de l'agent. Tester les [cas synthétiques](../tests/scenarios.md), puis un lot réel minimal seulement si les droits sont établis. Comparer à une lecture humaine/des métriques de référence, inspecter les abstentions. Faire une observation silencieuse sans écriture ; décider avant activation à partir d'une grille d'acceptation. Versionner code/règles et proposer un diff ciblé ; sauvegarder uniquement les cibles modifiées et vérifier les empreintes. Arrêter et restaurer le lot en cas d'échec. Ne pas réécrire les historiques.
 
 ## Expérimentation prédictive
 

@@ -13,7 +13,7 @@ Ce dépôt met à disposition **les prompts prêts à utiliser pour configurer l
 1. Créez un agent ou un projet nommé CoachRaymond.
 2. Placez les [instructions permanentes](prompts/00-instructions-agent.md) dans sa configuration.
 3. Ajoutez la [méthodologie](docs/methodologie.md), le [contrat des données](docs/architecture.md) et le [modèle de profil](templates/profil-athlete.md) à ses connaissances si la plateforme le permet ; sinon fournissez-les dans la conversation.
-4. Lancez le [prompt de configuration initiale](prompts/01-initialisation.md) puis choisissez vos sources et vos objectifs.
+4. Lancez le [prompt de configuration initiale](prompts/01-initialisation.md) puis choisissez votre source de vérité externe, vos fournisseurs complémentaires et vos objectifs.
 5. Utilisez les autres prompts selon les besoins : audit, planification, bilan, séance du jour, analyse et challenge.
 
 **[Documentation complète des prompts](docs/prompts.md)** · **[Tous les prompts](prompts/)** · **[Méthodologie](docs/methodologie.md)** · **[Validation](docs/validation.md)**
@@ -23,17 +23,18 @@ Ce dépôt met à disposition **les prompts prêts à utiliser pour configurer l
 Le cœur du coaching ne dépend d'aucune marque. Les sources et destinations sont interchangeables grâce à un contrat commun ; chaque utilisateur sélectionne ses fournisseurs et les autorisations appropriées. Le système peut travailler aussi à partir d'exports ou de données saisies manuellement.
 
 ```mermaid
-flowchart TD
-    A[Appareils et plateformes sportives] --> B[Connecteurs ou imports autorisés]
-    B --> C[Modèle de données commun et qualité]
-    D[Objectifs disponibilité ressenti] --> E[CoachRaymond]
-    C --> E
-    F[Base scientifique et règles de coaching] --> E
-    E --> G[Proposition de plan et séances]
-    G --> H[Validation utilisateur]
-    H --> I[Export ou connecteur de destination]
-    I --> J[Indoor et outdoor]
-    J --> A
+flowchart LR
+    A["Appareils et plateformes sportives"] --> B["Référentiel externe maître<br/>Source de vérité"]
+    B -->|"Lecture à la demande"| E["CoachRaymond<br/>Analyse et planification<br/>Sans stockage durable des données"]
+    D["Athlète<br/>Objectifs · disponibilité · ressenti"] --> E
+    F["Base scientifique et règles"] --> E
+    E --> G["Proposition de plan et séances"]
+    G --> H["Validation utilisateur"]
+    H --> I["Calendrier ou référentiel externe<br/>Plan validé"]
+    I --> J["Indoor et outdoor"]
+    J -->|"Activités réalisées"| B
+    classDef coach fill:#0D5E9B,stroke:#094875,color:#fff,stroke-width:3px
+    class E coach
 ```
 
 | Catégorie | Exemples de fournisseurs potentiels |
@@ -44,6 +45,14 @@ flowchart TD
 | Matériel outdoor | Compteur, montre, capteurs de puissance et de fréquence cardiaque |
 
 Ces noms illustrent l'ouverture de l'architecture ; ils **ne garantissent pas** des connecteurs, droits API ou formats d'export disponibles. Les fonctionnalités sont conditionnées par l'environnement de l'utilisateur.
+
+## Source de vérité externe et mémoire minimale
+
+**CoachRaymond est un moteur de coaching, pas une base de données.** Chaque utilisateur désigne un référentiel externe principal (Garmin Connect, Strava, Polar, Wahoo, etc.) qui fait foi pour ses données sportives : activités, poids, récupération, sommeil et autres mesures disponibles. Si une catégorie ne peut pas être hébergée dans ce référentiel, une source externe complémentaire doit être définie explicitement.
+
+L'agent consulte les données à la demande. Il ne maintient aucun historique, profil, registre physiologique ni calendrier durable dans sa propre mémoire. Seuls les instructions, les références aux sources et le contexte transitoire nécessaires à son fonctionnement sont conservés au minimum. Les plans et décisions validés sont enregistrés à l'extérieur de l'agent, avec accord et vérification. La source de vérité prime toujours sur un souvenir de conversation ou une copie secondaire.
+
+Cette règle fait partie intégrante de la [méthodologie](docs/methodologie.md) et des [instructions permanentes](prompts/00-instructions-agent.md).
 
 ## Philosophie
 
@@ -56,19 +65,19 @@ Ces noms illustrent l'ouverture de l'architecture ; ils **ne garantissent pas** 
 
 ## Configuration de référence de l'auteur
 
-L'auteur du projet retient comme architecture de référence Garmin Connect pour la collecte, Intervals.icu pour l'analyse et la planification, et Zwift pour l'exécution indoor. Wahoo et TrainerRoad illustrent respectivement le matériel connecté et une plateforme complémentaire. Le schéma reste indépendant des appareils, comptes et réglages privés.
+**Garmin Connect est la source de vérité de l'auteur du projet pour l'ensemble de ses données d'athlète** : activités et entraînements réalisés, récupération, sommeil, HRV, fréquence cardiaque, poids, etc. Intervals.icu exploite les activités Garmin pour l'analyse complémentaire et héberge le calendrier des séances planifiées ; Zwift sert à l'exécution indoor. Wahoo et TrainerRoad illustrent respectivement le matériel connecté et une plateforme complémentaire. Le schéma reste indépendant des appareils, comptes et réglages privés.
 
 ```mermaid
 flowchart LR
     subgraph INPUT["Données et contexte"]
         direction TB
         ATH["Athlète<br/>Objectifs · disponibilités · ressenti"]
-        GAR["Garmin Connect<br/>Activités · sommeil · HRV · FC"]
-        INT["Intervals.icu<br/>Historique · courbes de puissance · charge"]
+        GAR["Garmin Connect — SOURCE DE VÉRITÉ<br/>Activités · récupération · poids · santé sportive"]
+        INT["Intervals.icu — analyse dérivée<br/>Courbes de puissance · charge"]
         METH["Base méthodologique<br/>Principes scientifiques · règles"]
     end
 
-    CR["CoachRaymond<br/>Analyse et décision<br/>Planification adaptative"]
+    CR["CoachRaymond<br/>Analyse et décision<br/>Pas de stockage durable des données athlète"]
 
     subgraph OUTPUT["Plan et exécution"]
         direction TB
@@ -78,20 +87,23 @@ flowchart LR
         OUT["Compteur Garmin<br/>Entraînement outdoor"]
     end
 
+    GAR -->|"Synchronisation des activités"| INT
     ATH -->|"Objectifs et retours"| CR
-    GAR -->|"Données sportives"| CR
-    INT -->|"Indicateurs et historique"| CR
+    GAR -->|"Données de référence à la demande"| CR
+    INT -->|"Indicateurs complémentaires"| CR
     METH -->|"Méthodes de coaching"| CR
     CR -->|"Plan et séances proposés"| VALID
     VALID -->|"Plan approuvé"| CAL
     CAL -->|"Si synchronisation ou export disponible"| ZW
     CAL -->|"Si synchronisation ou export disponible"| OUT
 
+    classDef master fill:#23683A,stroke:#174A28,color:#fff,stroke-width:3px
     classDef coach fill:#0D5E9B,stroke:#094875,color:#fff,stroke-width:3px
+    class GAR master
     class CR coach
 ```
 
-CoachRaymond est au centre du système : il analyse les activités et l'historique, tient compte des objectifs et du ressenti, puis propose un plan. Après validation, les séances sont destinées au calendrier et aux équipements d'entraînement. Les activités réalisées alimentent à nouveau Garmin Connect et Intervals.icu selon les synchronisations disponibles, fermant la boucle de suivi.
+CoachRaymond est au centre du système, mais ne devient jamais le référentiel de l'athlète. Il consulte Garmin en priorité, complète l'analyse avec les indicateurs calculés par Intervals.icu, puis propose un plan. Après validation, les séances sont conservées dans le calendrier externe et diffusées lorsque les intégrations le permettent. Les activités effectuées reviennent dans Garmin, puis alimentent les analyses complémentaires. Les objectifs ou décisions que Garmin ne permet pas de conserver sont placés dans un référentiel externe adapté, choisi explicitement, en dehors du chat.
 
 Cette configuration est un **exemple**, pas une dépendance. Voir [l'architecture de référence](examples/configuration-auteur.md). Aucun historique personnel ni résultat de test médical de l'auteur n'est publié dans ce kit.
 
